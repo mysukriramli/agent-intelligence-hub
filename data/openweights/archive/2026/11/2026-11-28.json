@@ -1,185 +1,185 @@
 {
   "metadata": {
     "domain": "openweights",
-    "generated_at": "2026-11-28T14:50:34.183799+00:00",
+    "generated_at": "2026-11-28T23:11:20.895160+00:00",
     "total_items": 25,
     "schema_version": "1.0.0"
   },
   "models": [
     {
-      "model_id": "Vinayybg/annopilot-rfdetr-large-taco",
-      "last_modified": "2026-11-28T14:50:32.000Z",
+      "model_id": "dexpoint/bimanual-experiment-checkpoints-20261126",
+      "last_modified": "2026-11-28T23:11:16.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "robotics"
+    },
+    {
+      "model_id": "xostu/pazlo",
+      "last_modified": "2026-11-28T23:11:13.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "unknown"
     },
     {
-      "model_id": "daruokta/bifocalgemma-2it-2it",
-      "last_modified": "2026-11-28T14:50:31.000Z",
+      "model_id": "l52mas/canary-1b-flash-nahuatl-azz-lora",
+      "last_modified": "2026-11-28T23:11:09.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "unknown"
     },
     {
-      "model_id": "netprojects/Qwen3.8-27B-pi-adapted-MLX-3bit",
-      "last_modified": "2026-11-28T14:50:31.000Z",
-      "likes": 0,
-      "downloads": 75,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "model_id": "netprojects/Qwen3.8-27B-pi-adapted-MLX-2.5bit",
-      "last_modified": "2026-11-28T14:50:28.000Z",
-      "likes": 0,
-      "downloads": 59,
-      "pipeline_tag": "text-generation"
-    },
-    {
-      "model_id": "netprojects/Qwen3.8-27B-opencode-adapted-MLX-bf16",
-      "last_modified": "2026-11-28T14:50:26.000Z",
-      "likes": 1,
-      "downloads": 508,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "model_id": "Tonic/drone-detectonic-0.1-code",
-      "last_modified": "2026-11-28T14:50:25.000Z",
-      "likes": 1,
-      "downloads": 29,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "netprojects/Qwen3.8-27B-opencode-adapted-MLX-8bit",
-      "last_modified": "2026-11-28T14:50:24.000Z",
-      "likes": 1,
-      "downloads": 571,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "model_id": "inferencerlabs/Ling-3.1-flash-1019-MLX-Q6",
-      "last_modified": "2026-11-28T14:50:24.000Z",
+      "model_id": "SimpleTuner/hdit-plus-512px-edit",
+      "last_modified": "2026-11-28T23:11:08.000Z",
       "likes": 1,
       "downloads": 0,
-      "pipeline_tag": "text-generation"
-    },
-    {
-      "model_id": "16A3/5EiDIRS9Ptbksnqe",
-      "last_modified": "2026-11-28T14:50:23.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "netprojects/Qwen3.8-27B-opencode-adapted-MLX-6bit",
-      "last_modified": "2026-11-28T14:50:22.000Z",
-      "likes": 0,
-      "downloads": 187,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "model_id": "16A3/aqAuHzxuSBZPj62X",
-      "last_modified": "2026-11-28T14:50:21.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "dalatexcoder/LFM3-1.7B-heretic-MLX-6Bit",
-      "last_modified": "2026-11-28T14:50:21.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "netprojects/Qwen3.8-27B-opencode-adapted-MLX-4bit",
-      "last_modified": "2026-11-28T14:50:20.000Z",
-      "likes": 7,
-      "downloads": 927,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "model_id": "netprojects/Qwen3.8-27B-opencode-adapted-MLX-3bit",
-      "last_modified": "2026-11-28T14:50:18.000Z",
-      "likes": 0,
-      "downloads": 54,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "model_id": "netprojects/Qwen3.8-27B-hermes-adapted-MLX-bf16",
-      "last_modified": "2026-11-28T14:50:15.000Z",
-      "likes": 0,
-      "downloads": 143,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "model_id": "netprojects/Qwen3.8-27B-hermes-adapted-MLX-8bit",
-      "last_modified": "2026-11-28T14:50:13.000Z",
-      "likes": 0,
-      "downloads": 108,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "model_id": "netprojects/Qwen3.8-27B-hermes-adapted-MLX-6bit",
-      "last_modified": "2026-11-28T14:50:11.000Z",
-      "likes": 1,
-      "downloads": 395,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "model_id": "SimpleTuner/hdit-plus-128px-cc12m-json",
-      "last_modified": "2026-11-28T14:50:10.000Z",
-      "likes": 0,
-      "downloads": 1359,
       "pipeline_tag": "text-to-image"
     },
     {
-      "model_id": "netprojects/Qwen3.8-27B-hermes-adapted-MLX-4bit",
-      "last_modified": "2026-11-28T14:50:09.000Z",
+      "model_id": "drdavidprivacy/alderwyn_test_model",
+      "last_modified": "2026-11-28T23:11:04.000Z",
       "likes": 0,
-      "downloads": 155,
-      "pipeline_tag": "image-text-to-text"
+      "downloads": 0,
+      "pipeline_tag": "tabular-classification"
     },
     {
-      "model_id": "netprojects/Qwen3.8-27B-hermes-adapted-MLX-3bit",
-      "last_modified": "2026-11-28T14:50:07.000Z",
-      "likes": 1,
-      "downloads": 396,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "model_id": "netprojects/Qwen3.8-27B-hermes-adapted-MLX-2.5bit",
-      "last_modified": "2026-11-28T14:50:05.000Z",
-      "likes": 0,
-      "downloads": 64,
-      "pipeline_tag": "text-generation"
-    },
-    {
-      "model_id": "netprojects/Qwen-Concept-27B-MLX-4bit",
-      "last_modified": "2026-11-28T14:50:01.000Z",
-      "likes": 0,
-      "downloads": 91,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "model_id": "jtaylorexe/Pragma-1-2B-WGSL",
-      "last_modified": "2026-11-28T14:50:00.000Z",
+      "model_id": "jjrussell10/sft3b-tulu3-dG2_ge50",
+      "last_modified": "2026-11-28T23:11:04.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "unknown"
     },
     {
-      "model_id": "pranil00/Phi-3-mini-4k-instruct-bnb-4bit-BYM",
-      "last_modified": "2026-11-28T14:49:59.000Z",
+      "model_id": "thiagovelsa/Inkling-2-Mini-Unbound-Fast-AntiOverthink-GGUF",
+      "last_modified": "2026-11-28T23:11:03.000Z",
+      "likes": 1,
+      "downloads": 1113,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "azarath-faisal/reality-check-brain-weights",
+      "last_modified": "2026-11-28T23:11:00.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "stefanocarrera/kic_M_Qwen3-8B_python_t0.5_g1_1",
+      "last_modified": "2026-11-28T23:10:55.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "text-generation"
     },
     {
-      "model_id": "dalatexcoder/LFM3-1.7B-heretic-MLX-8Bit",
-      "last_modified": "2026-11-28T14:49:55.000Z",
+      "model_id": "294-288-pretrain-interaction-2/410M-rtp-v2",
+      "last_modified": "2026-11-28T23:10:51.000Z",
       "likes": 0,
       "downloads": 0,
-      "pipeline_tag": "image-text-to-text"
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "Aciv/webGrouding",
+      "last_modified": "2026-11-28T23:10:46.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "alegendaryfish/olmo2-nvfp4-qat-checkpoints",
+      "last_modified": "2026-11-28T23:10:45.000Z",
+      "likes": 1,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "netplas/kumruv3k",
+      "last_modified": "2026-11-28T23:10:40.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "arte8/lakeshore-ticket-sorter",
+      "last_modified": "2026-11-28T23:10:39.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "text-classification"
+    },
+    {
+      "model_id": "17A9/XcGfaIBxgSUSRs6I",
+      "last_modified": "2026-11-28T23:10:36.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "17A9/kQy3LZvFkvwRMtMU",
+      "last_modified": "2026-11-28T23:10:36.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "eatorres510/Qwen3-30B-A3B-MLX-EITS-3-6bit",
+      "last_modified": "2026-11-28T23:10:35.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "tntholley/zophiae-lightweight-run2",
+      "last_modified": "2026-11-28T23:10:26.000Z",
+      "likes": 1,
+      "downloads": 24,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "C3Nt0/mosaic-n2-traduttore",
+      "last_modified": "2026-11-28T23:10:18.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "JobSeekers/rc-act-sean-v2",
+      "last_modified": "2026-11-28T23:10:15.000Z",
+      "likes": 1,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "Octavian123/civit2",
+      "last_modified": "2026-11-28T23:10:09.000Z",
+      "likes": 2,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "ent1tyHF/dcpt-checkpoints",
+      "last_modified": "2026-11-28T23:10:07.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "AMAImedia/NOESIS_DHCF-FNO-part2",
+      "last_modified": "2026-11-28T23:10:04.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "text-to-audio"
+    },
+    {
+      "model_id": "hexedvow/my-rvc",
+      "last_modified": "2026-11-28T23:10:03.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "jjrussell10/sft3b-tulu3-dG2_lt50",
+      "last_modified": "2026-11-28T23:10:03.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "text-generation"
     }
   ]
 }
