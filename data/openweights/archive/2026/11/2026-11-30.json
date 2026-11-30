@@ -1,185 +1,185 @@
 {
   "metadata": {
     "domain": "openweights",
-    "generated_at": "2026-11-30T05:29:41.274367+00:00",
+    "generated_at": "2026-11-30T17:57:08.758542+00:00",
     "total_items": 25,
     "schema_version": "1.0.0"
   },
   "models": [
     {
-      "model_id": "finvector/sbert_lora_ccdb_pair_adapter",
-      "last_modified": "2026-11-30T05:29:35.000Z",
+      "model_id": "fritskarl/Inkling-2-Mini-Unbound-v3-Fast-pi-oQ4e",
+      "last_modified": "2026-11-30T17:57:04.000Z",
+      "likes": 3,
+      "downloads": 313,
+      "pipeline_tag": "image-text-to-text"
+    },
+    {
+      "model_id": "jouseJG/RVC-Core",
+      "last_modified": "2026-11-30T17:57:04.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "unknown"
     },
     {
-      "model_id": "rocky250/bottleneck",
-      "last_modified": "2026-11-30T05:29:33.000Z",
+      "model_id": "gendomantelett/Xing4.1-Preview-NVFP4",
+      "last_modified": "2026-11-30T17:57:04.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "unknown"
     },
     {
-      "model_id": "bubskee/persona-geology-adapters",
-      "last_modified": "2026-11-30T05:29:31.000Z",
+      "model_id": "Franklalalala/rudra-expiry-1129-loop-fullpack",
+      "last_modified": "2026-11-30T17:57:03.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "fritskarl/Inkling-2-Mini-Unbound-v3-Fast-pi-IQ3_M-GGUF",
+      "last_modified": "2026-11-30T17:57:00.000Z",
       "likes": 1,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "kexinc06/gsm8krl-llama3.2-1B-lora",
-      "last_modified": "2026-11-30T05:29:27.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "guan-wang/EBFM-ClimbMix-1B",
-      "last_modified": "2026-11-30T05:29:25.000Z",
-      "likes": 1,
-      "downloads": 450,
-      "pipeline_tag": "fill-mask"
-    },
-    {
-      "model_id": "17A9/YTXOjOnJgGsPSntB",
-      "last_modified": "2026-11-30T05:29:22.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "swampfire/b6fa31a15f",
-      "last_modified": "2026-11-30T05:29:22.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "17A9/9R7UTLOcr4OpRzmY",
-      "last_modified": "2026-11-30T05:29:22.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "17A9/v3JicTKnlzQDgF0S",
-      "last_modified": "2026-11-30T05:29:22.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "sinhal/SageV2-8B-LongContext-NSFW-RP",
-      "last_modified": "2026-11-30T05:29:20.000Z",
-      "likes": 47,
-      "downloads": 12493,
+      "downloads": 437,
       "pipeline_tag": "text-generation"
     },
     {
-      "model_id": "mradermacher/TinyCode1.1-164M-Python-Instruct-GGUF",
-      "last_modified": "2026-11-30T05:29:13.000Z",
+      "model_id": "Chenregou/anima-lora-models",
+      "last_modified": "2026-11-30T17:56:59.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "unknown"
     },
     {
-      "model_id": "17A9/mGDjQFd1lXcwwCh3",
-      "last_modified": "2026-11-30T05:29:10.000Z",
+      "model_id": "TEDI-AI/GLM-LORA",
+      "last_modified": "2026-11-30T17:56:57.000Z",
+      "likes": 1,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "GOVINDFROM/coherence-reward-qwen3-4b-lora",
+      "last_modified": "2026-11-30T17:56:52.000Z",
+      "likes": 1,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "dacntt-kltn/cgan-chexpert-pleural-effusion",
+      "last_modified": "2026-11-30T17:56:50.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "unknown"
     },
     {
-      "model_id": "17A9/maxpv2EH5HcqaiWA",
-      "last_modified": "2026-11-30T05:29:10.000Z",
+      "model_id": "ScAGI/agillm-905b-serving-backup",
+      "last_modified": "2026-11-30T17:56:49.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "unknown"
     },
     {
-      "model_id": "mradermacher/linux-admin-copilot-1.5b-GGUF",
-      "last_modified": "2026-11-30T05:29:02.000Z",
+      "model_id": "Arko007/Zenyx-V3-Base",
+      "last_modified": "2026-11-30T17:56:47.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "ViuAI/Murli-V1.5-Code",
+      "last_modified": "2026-11-30T17:56:47.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "unknown"
     },
     {
-      "model_id": "Bharath0209/jeveration-gguf",
-      "last_modified": "2026-11-30T05:28:59.000Z",
+      "model_id": "PaulB04/ppo-LunarLander-v2",
+      "last_modified": "2026-11-30T17:56:47.000Z",
       "likes": 0,
       "downloads": 0,
-      "pipeline_tag": "text-to-image"
+      "pipeline_tag": "reinforcement-learning"
     },
     {
-      "model_id": "sdad1dsad21d/MyAwesomeModel-TestRepo",
-      "last_modified": "2026-11-30T05:28:57.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "feature-extraction"
-    },
-    {
-      "model_id": "Togata17/CSC2516-HW10-FineTuned-SmolLM2-135M",
-      "last_modified": "2026-11-30T05:28:56.000Z",
+      "model_id": "sleeepeer/ck-93f0c387",
+      "last_modified": "2026-11-30T17:56:46.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "unknown"
     },
     {
-      "model_id": "Ahmettahaahmet/tjk-ranker-v3-sonuclar",
-      "last_modified": "2026-11-30T05:28:51.000Z",
+      "model_id": "finanfa-tech/finanfa-ocr",
+      "last_modified": "2026-11-30T17:56:40.000Z",
+      "likes": 6,
+      "downloads": 119,
+      "pipeline_tag": "image-to-text"
+    },
+    {
+      "model_id": "rocky250/bottleneck",
+      "last_modified": "2026-11-30T17:56:16.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "unknown"
     },
     {
-      "model_id": "seintartop/q-26a86ee0-efe7f90-202611300443",
-      "last_modified": "2026-11-30T05:28:51.000Z",
+      "model_id": "TheWarrior01/synas-1-checkpoints",
+      "last_modified": "2026-11-30T17:56:13.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "unknown"
     },
     {
-      "model_id": "mradermacher/atom-zero-1.5b-GGUF",
-      "last_modified": "2026-11-30T05:28:45.000Z",
+      "model_id": "DavidHidary/microcosm",
+      "last_modified": "2026-11-30T17:56:10.000Z",
+      "likes": 1,
+      "downloads": 0,
+      "pipeline_tag": "reinforcement-learning"
+    },
+    {
+      "model_id": "sHEL1562/shelling",
+      "last_modified": "2026-11-30T17:56:07.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "unknown"
     },
     {
-      "model_id": "daruokta/bifocalgemma-2it-4it",
-      "last_modified": "2026-11-30T05:28:44.000Z",
+      "model_id": "Shrijanagain/Speed-2-1B-SFT",
+      "last_modified": "2026-11-30T17:56:06.000Z",
+      "likes": 1,
+      "downloads": 1578,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "AlyssaMeczkowska/gsm8ksft-llama3.2-1B-lora",
+      "last_modified": "2026-11-30T17:56:06.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "unknown"
     },
     {
-      "model_id": "DeepNarra/Hiraya",
-      "last_modified": "2026-11-30T05:28:42.000Z",
-      "likes": 0,
-      "downloads": 1652,
-      "pipeline_tag": "text-to-image"
-    },
-    {
-      "model_id": "Plebbersen/Jessica",
-      "last_modified": "2026-11-30T05:28:41.000Z",
+      "model_id": "shumittws/civitai-mirror-672628",
+      "last_modified": "2026-11-30T17:56:03.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "unknown"
     },
     {
-      "model_id": "yang31210999/opd-lab-b300-pub",
-      "last_modified": "2026-11-30T05:28:39.000Z",
+      "model_id": "bhargavijaiswal/nppe2-mt5-disfluency",
+      "last_modified": "2026-11-30T17:56:03.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "unknown"
     },
     {
-      "model_id": "LupusZhao/ama564-gpt2-rope-50m",
-      "last_modified": "2026-11-30T05:28:37.000Z",
+      "model_id": "Franklalalala/india-archive-1123-ro26-3s-1024",
+      "last_modified": "2026-11-30T17:56:02.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "dexpoint/bimanual-experiment-checkpoints-20261126",
+      "last_modified": "2026-11-30T17:56:00.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "robotics"
     }
   ]
 }
