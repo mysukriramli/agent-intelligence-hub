@@ -1,0 +1,170 @@
+{
+  "metadata": {
+    "domain": "fda",
+    "generated_at": "2026-12-01T08:19:33.383218+00:00",
+    "total_items": 20,
+    "schema_version": "1.0.0"
+  },
+  "recalls": [
+    {
+      "recall_number": "D-0184-2027",
+      "recalling_firm": "Advanced Cosmetic Research Laboratories, Inc.",
+      "product_description": "shield labs BODY ACNE WASH (benzoyl peroxide10%), 8.5 fl oz / 250 mL bottles, Distributed by Shield Skin LLC, Miami, FL 333130 UPC 1 991284 72073 2",
+      "reason_for_recall": "CGMP Deviations",
+      "classification": "Class II",
+      "report_date": "20261125"
+    },
+    {
+      "recall_number": "D-0193-2027",
+      "recalling_firm": "Teva Pharmaceuticals USA, Inc",
+      "product_description": "Dasatinib Tablets, 100 mg, 30 Tablets per bottle, Rx only, Manufactured For: Teva Pharmaceuticals, Parsippany, NJ 07054.  NDC: 0480-5104-56",
+      "reason_for_recall": "Product Mix-up: 50mg Dasatinib tablets found in two bottles of Dasatinib 100mg tablets.",
+      "classification": "Class II",
+      "report_date": "20261125"
+    },
+    {
+      "recall_number": "D-0183-2027",
+      "recalling_firm": "Unichem Pharmaceuticals USA Inc.",
+      "product_description": "Amiodarone Hydrochloride Tablets, USP, 200 mg, 60 Tablets per bottle, Rx Only, Manufactured by: UNICHEM LABORATORIES LTD., Ind. Area, Meerut Road, Ghaziabad -201 003, India. Manufactured for: UNICHEM LABORATORIES (USA), INC., East Brunswick, NJ 08816.  NDC: 29300-359-16",
+      "reason_for_recall": "Presence of Foreign Substance",
+      "classification": "Class II",
+      "report_date": "20261125"
+    },
+    {
+      "recall_number": "D-0187-2027",
+      "recalling_firm": "SUN PHARMACEUTICAL INDUSTRIES INC",
+      "product_description": "Sumatriptan and Naproxen Sodium Tablets, 85mg/500mg, 9-count bottle, Rx only, Northstar Healthcase Holdings Ltd., NDC 16714-891-01.",
+      "reason_for_recall": "Failed Dissolution Specifications: (OOS) results was observed for dissolution Test during the analysis performed at the 12month Stability",
+      "classification": "Class II",
+      "report_date": "20261125"
+    },
+    {
+      "recall_number": "",
+      "recalling_firm": "LEESAR, INC",
+      "product_description": "Succinylcholine Chloride 120 mg/6mL, 20 mg/mL, 10 mL syringe, Rx Only, Injection for IV use, Leesar INC 2727 Winkler Ave Fort Meyers FL 33901, NDC 6898562991",
+      "reason_for_recall": "Lack of Assurance of Steriliry: FDA inspection",
+      "classification": "Not Yet Classified",
+      "report_date": "20261125"
+    },
+    {
+      "recall_number": "D-0186-2027",
+      "recalling_firm": "SUN PHARMACEUTICAL INDUSTRIES INC",
+      "product_description": "Sumatriptan and Naproxen Sodium Tablets, 85mg/500mg,9-count bottle,  Rx only, SUN PHARMA, NDC 47335-410-22.",
+      "reason_for_recall": "Failed Dissolution Specifications: (OOS) results was observed for dissolution Test during the analysis performed at the 12month Stability",
+      "classification": "Class II",
+      "report_date": "20261125"
+    },
+    {
+      "recall_number": "D-0190-2027",
+      "recalling_firm": "American Regent, Inc.",
+      "product_description": "Cyanocobalamin Injection, USP, 1,000 mcg/mL, 1 mL in a 2mL  Multiple-Dose Vial, Rx only, American Regent, Inc., Shirley, NY 11967, Pack NDC: 0517-0031-25, Vial NDC 0517-0031-01.",
+      "reason_for_recall": "Presence of Particulate Matter: presence of cellulose fiber",
+      "classification": "Class II",
+      "report_date": "20261125"
+    },
+    {
+      "recall_number": "D-0188-2027",
+      "recalling_firm": "KM PHARMACEUTICAL CO., LTD.",
+      "product_description": "foamgle Mouthwash, Super Mint (Allantoin 0.05%), 50 ml/1.69 fl. oz per bottle, Manufacturer & Distributor: KM PHARMACEUTICAL Co., Ltd., 121 Pyeongtaekhang-ro, 268 beon-gil, Poseung-eup, Pyeongtaek, Gyeonggi 17953, South Korea.  NDC Carton: 50555-210-02; NDC Bottle:  50555-210-01",
+      "reason_for_recall": "cGMP Deviations.",
+      "classification": "Class II",
+      "report_date": "20261125"
+    },
+    {
+      "recall_number": "D-0191-2027",
+      "recalling_firm": "B BRAUN MEDICAL INC",
+      "product_description": "Sterile Water for Injection, USP, 2000 mL, 2L Bag, B. Braun Medical Inc., Bethlehem, PA 18018 USA, NDC 0264-7385-50.",
+      "reason_for_recall": "Lack of Assurance of Sterility",
+      "classification": "Class II",
+      "report_date": "20261125"
+    },
+    {
+      "recall_number": "D-0176-2027",
+      "recalling_firm": "ORL Labs LLC",
+      "product_description": "ORL Organic Oral Care Cinnamint toothpaste, 4 oz., ORL, ORL Labs, LLC, Scottsdale, Arizona, USA UPC# 850006245512",
+      "reason_for_recall": "Cross-contamination: The firm was notified by the FDA of sampling results which found the presence of progesterone, estradiol, or dehydroepiandrosterone (DHEA)",
+      "classification": "Class II",
+      "report_date": "20261118"
+    },
+    {
+      "recall_number": "D-0177-2027",
+      "recalling_firm": "ORL Labs LLC",
+      "product_description": "ORL Organic Oral Care Fresh Mint natural toothpaste, 4 oz., ORL, Manufactured in USA, ORL Labs, LLC, Scottsdale, Arizona, USA, UPC 850006245499",
+      "reason_for_recall": "Cross-contamination: The firm was notified by the FDA of sampling results which found the presence of progesterone, estradiol, or dehydroepiandrosterone (DHEA)",
+      "classification": "Class II",
+      "report_date": "20261118"
+    },
+    {
+      "recall_number": "D-0180-2027",
+      "recalling_firm": "ORL Labs LLC",
+      "product_description": "ORL Organic Oral Care Fresh mint mouthwash, 16.9 oz., ORL, Manufactured in USA, ORL Labs, LLC, Scottsdale, Arizona, USA, UPC# #850006245451",
+      "reason_for_recall": "Cross-contamination: The firm was notified by the FDA of sampling results which found the presence of progesterone, estradiol, or dehydroepiandrosterone (DHEA)",
+      "classification": "Class II",
+      "report_date": "20261118"
+    },
+    {
+      "recall_number": "D-0178-2027",
+      "recalling_firm": "ORL Labs LLC",
+      "product_description": "ORL Organic Oral Care Bubblegum Kids Mouthwash, 16.9 oz.,  ORL, ORL Labs, LLC, Scottsdale, Arizona, USA, UPC# #850006245475",
+      "reason_for_recall": "Cross-contamination: The firm was notified by the FDA of sampling results which found the presence of progesterone, estradiol, or dehydroepiandrosterone (DHEA)",
+      "classification": "Class II",
+      "report_date": "20261118"
+    },
+    {
+      "recall_number": "D-0189-2027",
+      "recalling_firm": "IBeautiStore.com",
+      "product_description": "UMARY Acido Hialuronico, also known as: \"New Hyaluronic Acid 850mg Sealed 30 Caps\", Suplemento Alimenticio, Contenido Neto: 30 capletas de 850 mg.",
+      "reason_for_recall": "Marketed without approved NDA/ANDA- FDA laboratory analysis found product to be tainted with undeclared ingredients: Dexamethasone, Diclofenac and Omeprazole.",
+      "classification": "Class I",
+      "report_date": "20261118"
+    },
+    {
+      "recall_number": "D-0174-2027",
+      "recalling_firm": "SUN PHARMACEUTICAL INDUSTRIES INC",
+      "product_description": "Lisdexamfetamine Dimesylate Capsules 40 mg, 100-count bottle, Rx Only, Manufactured by: Ohm Laboratories, New Brunswick, NJ 08901, Distributed by: Sun Pharmaceutical Industries, Inc., Cranbury, NJ 08512. NDC 57664-049-88.",
+      "reason_for_recall": "Failed Dissolution Specifications",
+      "classification": "Class II",
+      "report_date": "20261118"
+    },
+    {
+      "recall_number": "D-0179-2027",
+      "recalling_firm": "ORL Labs LLC",
+      "product_description": "Organic Oral Care Cinnamint Kids Mouthwash, 16.9 oz., ORL, ORL Labs, LLC, Scottsdale, Arizona, USA, 16.9 oz. UPC# #850006245468",
+      "reason_for_recall": "Cross-contamination: The firm was notified by the FDA of sampling results which found the presence of progesterone, estradiol, or dehydroepiandrosterone (DHEA)",
+      "classification": "Class II",
+      "report_date": "20261118"
+    },
+    {
+      "recall_number": "D-0175-2027",
+      "recalling_firm": "ORL Labs LLC",
+      "product_description": "ORL Organic Oral Care Bubblegum Kids natural toothpaste, 4 oz., ORL, Manufactured in USA, ORL LAbs, LLC, Scottsdale, Arizona, USA,  UPC# 850006245505",
+      "reason_for_recall": "Cross-contamination: The firm was notified by the FDA of sampling results which found the presence of progesterone, estradiol, or dehydroepiandrosterone (DHEA)",
+      "classification": "Class II",
+      "report_date": "20261118"
+    },
+    {
+      "recall_number": "D-0145-2027",
+      "recalling_firm": "Victory Medical Center Pharmacy",
+      "product_description": "THYMOSIN ALPHA-1 (MDV) 3MG/ML **5ML**, VMC, Victory Medical Center Pharmacy, Austin, Texas",
+      "reason_for_recall": "Lack of Processing Controls",
+      "classification": "Class II",
+      "report_date": "20261111"
+    },
+    {
+      "recall_number": "D-0122-2027",
+      "recalling_firm": "Victory Medical Center Pharmacy",
+      "product_description": "CAGRILINTIDE/GLYCINE/B12 (MDV) 3.75/5/1MG/ML **1ML**, VMC, Victory Medical Center Pharmacy, Austin, Texas",
+      "reason_for_recall": "Lack of Processing Controls",
+      "classification": "Class II",
+      "report_date": "20261111"
+    },
+    {
+      "recall_number": "D-0125-2027",
+      "recalling_firm": "Victory Medical Center Pharmacy",
+      "product_description": "CJC-1295/IPAMORELIN (MDV) 2/2MG/ML **5ML**, VMC, Victory Medical Center Pharmacy, Austin, Texas",
+      "reason_for_recall": "Lack of Processing Controls",
+      "classification": "Class II",
+      "report_date": "20261111"
+    }
+  ]
+}

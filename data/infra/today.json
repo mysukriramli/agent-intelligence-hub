@@ -1,7 +1,7 @@
 {
   "metadata": {
     "domain": "infra",
-    "generated_at": "2026-11-30T17:57:08.411288+00:00",
+    "generated_at": "2026-12-01T08:19:33.034109+00:00",
     "total_items": 4,
     "schema_version": "1.0.0"
   },
@@ -13,14 +13,8 @@
     },
     {
       "provider": "Anthropic",
-      "overall_status": "Partially Degraded Service",
-      "active_incidents": [
-        {
-          "name": "Claude for Microsoft 365 add-in missing for some users",
-          "status": "monitoring",
-          "impact": "major"
-        }
-      ]
+      "overall_status": "All Systems Operational",
+      "active_incidents": []
     },
     {
       "provider": "GitHub",
