@@ -1,0 +1,185 @@
+{
+  "metadata": {
+    "domain": "openweights",
+    "generated_at": "2026-12-02T09:53:30.520860+00:00",
+    "total_items": 25,
+    "schema_version": "1.0.0"
+  },
+  "models": [
+    {
+      "model_id": "Tanvir106/TokenCal-Q1-Research",
+      "last_modified": "2026-12-02T09:53:27.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "toolathlon-eval-06/MyAwesomeModel-TestRepo",
+      "last_modified": "2026-12-02T09:53:23.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "timmyboy26/LTX-Video-2B-0.9.8-distilled-QNN",
+      "last_modified": "2026-12-02T09:53:16.000Z",
+      "likes": 4,
+      "downloads": 0,
+      "pipeline_tag": "text-to-video"
+    },
+    {
+      "model_id": "asd12231xac12/MyAwesomeModel-TestRepo",
+      "last_modified": "2026-12-02T09:53:12.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "feature-extraction"
+    },
+    {
+      "model_id": "8q0sb/koharu-onnx",
+      "last_modified": "2026-12-02T09:53:11.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "Jomanne3/MyAwesomeModel-TestRepo",
+      "last_modified": "2026-12-02T09:53:11.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "feature-extraction"
+    },
+    {
+      "model_id": "abeer5066/qwen3.5-0.8b-finetuned-bengali-ocr",
+      "last_modified": "2026-12-02T09:53:10.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "yoavgurarieh/fb-gpt-oss-20b-misc",
+      "last_modified": "2026-12-02T09:53:09.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "alexandreprates/zAI-checkpoints",
+      "last_modified": "2026-12-02T09:53:06.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "reinforcement-learning"
+    },
+    {
+      "model_id": "Amida-AI/Shikigami-594B-A17B-GGUF",
+      "last_modified": "2026-12-02T09:52:59.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "ctx0akib/ctx0an",
+      "last_modified": "2026-12-02T09:52:55.000Z",
+      "likes": 1,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "joeynyc/CellGemma-E4B-MLX-6bit-Mixed",
+      "last_modified": "2026-12-02T09:52:49.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "TimDeepseek/qwen-decision-lab",
+      "last_modified": "2026-12-02T09:52:43.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "yoavgurarieh/fb-gpt-oss-20b-redline",
+      "last_modified": "2026-12-02T09:52:29.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "damarges/Qwen3.8-Flash-Next-Avalon-Q5_K-Hybrid-GGUF",
+      "last_modified": "2026-12-02T09:52:29.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "DeepNarra/Hiraya",
+      "last_modified": "2026-12-02T09:52:24.000Z",
+      "likes": 0,
+      "downloads": 4030,
+      "pipeline_tag": "text-to-image"
+    },
+    {
+      "model_id": "mehdiminahil/vib-net-checkpoints_run2",
+      "last_modified": "2026-12-02T09:52:15.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "rakutens/Spark-X2.6-4B-quantized-noloop-GGUF",
+      "last_modified": "2026-12-02T09:52:15.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "AMAImedia/Hy4-Flash-BF16-GGUF",
+      "last_modified": "2026-12-02T09:52:10.000Z",
+      "likes": 0,
+      "downloads": 1306,
+      "pipeline_tag": "image-text-to-text"
+    },
+    {
+      "model_id": "8q0sb/manga-inpaint-runs",
+      "last_modified": "2026-12-02T09:52:08.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "wendell0218/Movens-Zero-XL",
+      "last_modified": "2026-12-02T09:52:04.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "safafe2234/MyAwesomeModel-TestRepo",
+      "last_modified": "2026-12-02T09:51:59.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "feature-extraction"
+    },
+    {
+      "model_id": "dariakryvosheieva/inkling-looped-lens-v1",
+      "last_modified": "2026-12-02T09:51:57.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "electroglyph/Ternary-Bonsai-2.5-27B-heretic-GGUF2",
+      "last_modified": "2026-12-02T09:51:57.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "aashr-n/looped-lens-inkling2-mini",
+      "last_modified": "2026-12-02T09:51:50.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    }
+  ]
+}
