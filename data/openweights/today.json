@@ -1,185 +1,185 @@
 {
   "metadata": {
     "domain": "openweights",
-    "generated_at": "2026-12-02T09:53:30.520860+00:00",
+    "generated_at": "2026-12-03T14:16:14.201506+00:00",
     "total_items": 25,
     "schema_version": "1.0.0"
   },
   "models": [
     {
-      "model_id": "Tanvir106/TokenCal-Q1-Research",
-      "last_modified": "2026-12-02T09:53:27.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "toolathlon-eval-06/MyAwesomeModel-TestRepo",
-      "last_modified": "2026-12-02T09:53:23.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "timmyboy26/LTX-Video-2B-0.9.8-distilled-QNN",
-      "last_modified": "2026-12-02T09:53:16.000Z",
-      "likes": 4,
-      "downloads": 0,
-      "pipeline_tag": "text-to-video"
-    },
-    {
-      "model_id": "asd12231xac12/MyAwesomeModel-TestRepo",
-      "last_modified": "2026-12-02T09:53:12.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "feature-extraction"
-    },
-    {
-      "model_id": "8q0sb/koharu-onnx",
-      "last_modified": "2026-12-02T09:53:11.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "Jomanne3/MyAwesomeModel-TestRepo",
-      "last_modified": "2026-12-02T09:53:11.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "feature-extraction"
-    },
-    {
-      "model_id": "abeer5066/qwen3.5-0.8b-finetuned-bengali-ocr",
-      "last_modified": "2026-12-02T09:53:10.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "yoavgurarieh/fb-gpt-oss-20b-misc",
-      "last_modified": "2026-12-02T09:53:09.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "alexandreprates/zAI-checkpoints",
-      "last_modified": "2026-12-02T09:53:06.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "reinforcement-learning"
-    },
-    {
-      "model_id": "Amida-AI/Shikigami-594B-A17B-GGUF",
-      "last_modified": "2026-12-02T09:52:59.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "ctx0akib/ctx0an",
-      "last_modified": "2026-12-02T09:52:55.000Z",
+      "model_id": "reaperdoesntknow/Qwen3-1.7B-Coder-Distilled-SFT",
+      "last_modified": "2026-12-03T14:16:12.000Z",
       "likes": 1,
+      "downloads": 2397,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "SpeechAntiSpoofingBenchmarks/ProSDD-ASV19",
+      "last_modified": "2026-12-03T14:16:12.000Z",
+      "likes": 0,
+      "downloads": 240,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "reaperdoesntknow/Qwen3-0.6B-Distilled-30B-A3B-Thinking-SFT-GGUF",
+      "last_modified": "2026-12-03T14:16:10.000Z",
+      "likes": 0,
+      "downloads": 4257,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "reaperdoesntknow/Qwen3-0.6B-Distilled-30B-A3B-Thinking-SFT",
+      "last_modified": "2026-12-03T14:16:08.000Z",
+      "likes": 2,
+      "downloads": 2082,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "SpeechAntiSpoofingBenchmarks/Pellav3",
+      "last_modified": "2026-12-03T14:16:08.000Z",
+      "likes": 0,
+      "downloads": 270,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "reaperdoesntknow/Qwen3-0.6B-Distilled-30B-A3B",
+      "last_modified": "2026-12-03T14:16:07.000Z",
+      "likes": 0,
+      "downloads": 2014,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "Yashhh999/gradientTrace",
+      "last_modified": "2026-12-03T14:16:07.000Z",
+      "likes": 1,
+      "downloads": 179,
+      "pipeline_tag": "text-classification"
+    },
+    {
+      "model_id": "reaperdoesntknow/Qemma-sft",
+      "last_modified": "2026-12-03T14:16:06.000Z",
+      "likes": 1,
+      "downloads": 1915,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "Abhaykoul/KLM-1.6-Chat-Looped-CORT",
+      "last_modified": "2026-12-03T14:16:05.000Z",
+      "likes": 0,
       "downloads": 0,
       "pipeline_tag": "unknown"
     },
     {
-      "model_id": "joeynyc/CellGemma-E4B-MLX-6bit-Mixed",
-      "last_modified": "2026-12-02T09:52:49.000Z",
+      "model_id": "reaperdoesntknow/Qemma-redux",
+      "last_modified": "2026-12-03T14:16:04.000Z",
+      "likes": 0,
+      "downloads": 1835,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "SpeechAntiSpoofingBenchmarks/Pellav2",
+      "last_modified": "2026-12-03T14:16:04.000Z",
+      "likes": 0,
+      "downloads": 264,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "reaperdoesntknow/Qemma-Q14B",
+      "last_modified": "2026-12-03T14:16:03.000Z",
+      "likes": 3,
+      "downloads": 1951,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "smart-force/xandra-training-state",
+      "last_modified": "2026-12-03T14:16:02.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "text-generation"
     },
     {
-      "model_id": "TimDeepseek/qwen-decision-lab",
-      "last_modified": "2026-12-02T09:52:43.000Z",
+      "model_id": "reaperdoesntknow/Qemma-Q1.7B",
+      "last_modified": "2026-12-03T14:16:01.000Z",
       "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "yoavgurarieh/fb-gpt-oss-20b-redline",
-      "last_modified": "2026-12-02T09:52:29.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "damarges/Qwen3.8-Flash-Next-Avalon-Q5_K-Hybrid-GGUF",
-      "last_modified": "2026-12-02T09:52:29.000Z",
-      "likes": 0,
-      "downloads": 0,
+      "downloads": 1939,
       "pipeline_tag": "text-generation"
     },
     {
-      "model_id": "DeepNarra/Hiraya",
-      "last_modified": "2026-12-02T09:52:24.000Z",
-      "likes": 0,
-      "downloads": 4030,
-      "pipeline_tag": "text-to-image"
-    },
-    {
-      "model_id": "mehdiminahil/vib-net-checkpoints_run2",
-      "last_modified": "2026-12-02T09:52:15.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "rakutens/Spark-X2.6-4B-quantized-noloop-GGUF",
-      "last_modified": "2026-12-02T09:52:15.000Z",
-      "likes": 0,
-      "downloads": 0,
+      "model_id": "reaperdoesntknow/Qemma-GEI",
+      "last_modified": "2026-12-03T14:16:00.000Z",
+      "likes": 1,
+      "downloads": 1950,
       "pipeline_tag": "text-generation"
     },
     {
-      "model_id": "AMAImedia/Hy4-Flash-BF16-GGUF",
-      "last_modified": "2026-12-02T09:52:10.000Z",
-      "likes": 0,
-      "downloads": 1306,
-      "pipeline_tag": "image-text-to-text"
+      "model_id": "reaperdoesntknow/MoA-400M",
+      "last_modified": "2026-12-03T14:15:59.000Z",
+      "likes": 1,
+      "downloads": 1430,
+      "pipeline_tag": "text-generation"
     },
     {
-      "model_id": "8q0sb/manga-inpaint-runs",
-      "last_modified": "2026-12-02T09:52:08.000Z",
+      "model_id": "SpeechAntiSpoofingBenchmarks/Nes2Net",
+      "last_modified": "2026-12-03T14:15:59.000Z",
+      "likes": 0,
+      "downloads": 102,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "thangkt/prism-vn-sweep-1203",
+      "last_modified": "2026-12-03T14:15:59.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "unknown"
     },
     {
-      "model_id": "wendell0218/Movens-Zero-XL",
-      "last_modified": "2026-12-02T09:52:04.000Z",
+      "model_id": "reaperdoesntknow/MoA-155M",
+      "last_modified": "2026-12-03T14:15:58.000Z",
+      "likes": 0,
+      "downloads": 1414,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "reaperdoesntknow/MoA-100M",
+      "last_modified": "2026-12-03T14:15:57.000Z",
+      "likes": 1,
+      "downloads": 1416,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "reaperdoesntknow/MoA-150M",
+      "last_modified": "2026-12-03T14:15:57.000Z",
+      "likes": 3,
+      "downloads": 1426,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "SpeechAntiSpoofingBenchmarks/Nes2Net-X-CtrSVDD",
+      "last_modified": "2026-12-03T14:15:56.000Z",
+      "likes": 0,
+      "downloads": 217,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "reaperdoesntknow/Mini-oss-0.6b",
+      "last_modified": "2026-12-03T14:15:55.000Z",
+      "likes": 0,
+      "downloads": 1473,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "Tanvir106/TokenCal-Q1-Research",
+      "last_modified": "2026-12-03T14:15:54.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "unknown"
     },
     {
-      "model_id": "safafe2234/MyAwesomeModel-TestRepo",
-      "last_modified": "2026-12-02T09:51:59.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "feature-extraction"
-    },
-    {
-      "model_id": "dariakryvosheieva/inkling-looped-lens-v1",
-      "last_modified": "2026-12-02T09:51:57.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "electroglyph/Ternary-Bonsai-2.5-27B-heretic-GGUF2",
-      "last_modified": "2026-12-02T09:51:57.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "aashr-n/looped-lens-inkling2-mini",
-      "last_modified": "2026-12-02T09:51:50.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
+      "model_id": "reaperdoesntknow/LFM2.5-8B-A1B-Opus-Distil",
+      "last_modified": "2026-12-03T14:15:53.000Z",
+      "likes": 12,
+      "downloads": 1568,
+      "pipeline_tag": "text-generation"
     }
   ]
 }
