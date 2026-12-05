@@ -1,0 +1,185 @@
+{
+  "metadata": {
+    "domain": "openweights",
+    "generated_at": "2026-12-05T05:29:24.953344+00:00",
+    "total_items": 25,
+    "schema_version": "1.0.0"
+  },
+  "models": [
+    {
+      "model_id": "MOSSImageclora55/v32_nitocris_FGO",
+      "last_modified": "2026-12-05T05:29:23.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "ood-lab/cl-relay-dtn-ex35",
+      "last_modified": "2026-12-05T05:29:22.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "daanvdweijden/qwen2.5-7b-xsum_summary_nonpol_mix80-economic_right-s4",
+      "last_modified": "2026-12-05T05:29:21.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "Dohyeon-Lee-02/SkillVLA-checkpoints",
+      "last_modified": "2026-12-05T05:29:16.000Z",
+      "likes": 1,
+      "downloads": 0,
+      "pipeline_tag": "robotics"
+    },
+    {
+      "model_id": "ood-lab/cl-relay-dtn-ex34",
+      "last_modified": "2026-12-05T05:29:16.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "patrickamadeus/webshop_Llama-3.2-3B_SRmemo_bs4_ILSR.5000.5297",
+      "last_modified": "2026-12-05T05:29:16.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "Tanvir106/TokenCal-Q1-Research",
+      "last_modified": "2026-12-05T05:29:14.000Z",
+      "likes": 1,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "belztjti/smg-lora",
+      "last_modified": "2026-12-05T05:29:00.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "chomeed/task2_foveavla_s2relab_ftalign_d435pass_rel_chunk30_sirius_bs128_1204_20k",
+      "last_modified": "2026-12-05T05:28:54.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "robotics"
+    },
+    {
+      "model_id": "MuseCarlosia/my-lora-model",
+      "last_modified": "2026-12-05T05:28:53.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "Morrowmake/Qwen4-35B-A3B-FITQ-3.20bpw-Morrowmake",
+      "last_modified": "2026-12-05T05:28:48.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "image-text-to-text"
+    },
+    {
+      "model_id": "Morrowmake/Qwen4-35B-A3B-FITQ-5.00bpw-Morrowmake",
+      "last_modified": "2026-12-05T05:28:46.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "image-text-to-text"
+    },
+    {
+      "model_id": "gassser/ago-gpt-oss-20b-stem",
+      "last_modified": "2026-12-05T05:28:41.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "gassser/ago-gpt-oss-20b-stem-v2",
+      "last_modified": "2026-12-05T05:28:41.000Z",
+      "likes": 0,
+      "downloads": 863,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "Thengbeo/titi-bot",
+      "last_modified": "2026-12-05T05:28:38.000Z",
+      "likes": 1,
+      "downloads": 722,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "DmitryDB/GLM-5.3-Flash-apex-flash-1-abliterated-Maya-GGUF",
+      "last_modified": "2026-12-05T05:28:38.000Z",
+      "likes": 0,
+      "downloads": 663,
+      "pipeline_tag": "image-text-to-text"
+    },
+    {
+      "model_id": "Hazqeel/MedEnc-Arah-148M-ZeroTrain-v1",
+      "last_modified": "2026-12-05T05:28:38.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "sentence-similarity"
+    },
+    {
+      "model_id": "DeepNarra/Hiraya",
+      "last_modified": "2026-12-05T05:28:30.000Z",
+      "likes": 2,
+      "downloads": 8601,
+      "pipeline_tag": "text-to-image"
+    },
+    {
+      "model_id": "adityamishrawood/deit-retrieval-int4",
+      "last_modified": "2026-12-05T05:28:18.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "ood-lab/cl-relay-dtn-ex25",
+      "last_modified": "2026-12-05T05:28:17.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "spidysense1337/harbor-holm-27",
+      "last_modified": "2026-12-05T05:28:16.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "Reduanul1997/RepositoryE15_Paper_Reproduction",
+      "last_modified": "2026-12-05T05:28:15.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "minas2025/pf-scratch",
+      "last_modified": "2026-12-05T05:28:09.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "resiondy/moe-1.4b-v2-state",
+      "last_modified": "2026-12-05T05:28:06.000Z",
+      "likes": 1,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "ood-lab/cl-relay-dtn-ex32",
+      "last_modified": "2026-12-05T05:28:02.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    }
+  ]
+}

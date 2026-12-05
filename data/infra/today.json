@@ -1,15 +1,20 @@
 {
   "metadata": {
     "domain": "infra",
-    "generated_at": "2026-12-04T20:09:50.385393+00:00",
+    "generated_at": "2026-12-05T05:29:24.446148+00:00",
     "total_items": 4,
     "schema_version": "1.0.0"
   },
   "providers": [
     {
       "provider": "OpenAI",
-      "overall_status": "All Systems Operational",
+      "overall_status": "Partial System Degradation",
       "active_incidents": [
+        {
+          "name": "Elevated error rates in the Agents API",
+          "status": "monitoring",
+          "impact": "minor"
+        },
         {
           "name": "Intermittent errors starting and resuming Codex Cloud tasks",
           "status": "monitoring",
