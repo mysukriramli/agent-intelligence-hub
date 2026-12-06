@@ -1,185 +1,185 @@
 {
   "metadata": {
     "domain": "openweights",
-    "generated_at": "2026-12-06T05:06:43.956654+00:00",
+    "generated_at": "2026-12-06T14:57:39.873805+00:00",
     "total_items": 25,
     "schema_version": "1.0.0"
   },
   "models": [
     {
-      "model_id": "Xylolabs/Qwen3-8B-MLX-8bit",
-      "last_modified": "2026-12-06T05:06:41.000Z",
-      "likes": 0,
-      "downloads": 100,
-      "pipeline_tag": "text-generation"
-    },
-    {
-      "model_id": "Xylolabs/Qwen3-8B-MLX-4bit",
-      "last_modified": "2026-12-06T05:06:39.000Z",
-      "likes": 0,
-      "downloads": 126,
-      "pipeline_tag": "text-generation"
-    },
-    {
-      "model_id": "Shubham12864/plant-leaf-disease-detection-using-cnn",
-      "last_modified": "2026-12-06T05:06:38.000Z",
-      "likes": 1,
-      "downloads": 0,
-      "pipeline_tag": "image-classification"
-    },
-    {
-      "model_id": "Xylolabs/Qwen3-8B-Base-MLX-8bit",
-      "last_modified": "2026-12-06T05:06:38.000Z",
-      "likes": 0,
-      "downloads": 41,
-      "pipeline_tag": "text-generation"
-    },
-    {
-      "model_id": "Xylolabs/Qwen3-8B-Base-MLX-4bit",
-      "last_modified": "2026-12-06T05:06:36.000Z",
-      "likes": 0,
-      "downloads": 52,
-      "pipeline_tag": "text-generation"
-    },
-    {
-      "model_id": "ood-lab/cl-relay-dtn-ex26",
-      "last_modified": "2026-12-06T05:06:35.000Z",
+      "model_id": "ghostinthekernel/Anything-3-9B-GGUF",
+      "last_modified": "2026-12-06T14:57:38.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "unknown"
     },
     {
-      "model_id": "Xylolabs/Qwen3-4B-Thinking-2507-MLX-8bit",
-      "last_modified": "2026-12-06T05:06:35.000Z",
+      "model_id": "utabbatu/nemotron-3.5-parse-browser-pack",
+      "last_modified": "2026-12-06T14:57:36.000Z",
       "likes": 0,
-      "downloads": 31,
-      "pipeline_tag": "text-generation"
+      "downloads": 0,
+      "pipeline_tag": "unknown"
     },
     {
-      "model_id": "Xylolabs/Qwen3-4B-Thinking-2507-MLX-4bit",
-      "last_modified": "2026-12-06T05:06:33.000Z",
-      "likes": 0,
-      "downloads": 41,
-      "pipeline_tag": "text-generation"
-    },
-    {
-      "model_id": "wckwan/WebShop-Olmo3-7B-bstale-ngu-nostd-s1000-mb256-ch028",
-      "last_modified": "2026-12-06T05:06:33.000Z",
+      "model_id": "AnkuBL/qwen3-1p7b-slm-forge-sft",
+      "last_modified": "2026-12-06T14:57:35.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "unknown"
     },
     {
       "model_id": "ood-lab/cl-relay-dtn-ex25",
-      "last_modified": "2026-12-06T05:06:31.000Z",
+      "last_modified": "2026-12-06T14:57:34.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "unknown"
     },
     {
-      "model_id": "dacntt-kltn/cgan-chexpert-pleural-effusion",
-      "last_modified": "2026-12-06T05:06:31.000Z",
+      "model_id": "ihihihahai2/gemma-4-E4B-adapter",
+      "last_modified": "2026-12-06T14:57:22.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "unknown"
     },
     {
-      "model_id": "Xylolabs/Qwen3-4B-Thinking-2507-GGUF",
-      "last_modified": "2026-12-06T05:06:31.000Z",
-      "likes": 0,
-      "downloads": 3469,
-      "pipeline_tag": "text-generation"
-    },
-    {
-      "model_id": "Xylolabs/Qwen3-4B-SafeRL-MLX-8bit",
-      "last_modified": "2026-12-06T05:06:30.000Z",
-      "likes": 0,
-      "downloads": 31,
-      "pipeline_tag": "text-generation"
-    },
-    {
-      "model_id": "Xylolabs/Qwen3-4B-SafeRL-MLX-4bit",
-      "last_modified": "2026-12-06T05:06:28.000Z",
-      "likes": 0,
-      "downloads": 44,
-      "pipeline_tag": "text-generation"
-    },
-    {
-      "model_id": "Xylolabs/Qwen3-4B-SafeRL-GGUF",
-      "last_modified": "2026-12-06T05:06:26.000Z",
-      "likes": 0,
-      "downloads": 3488,
-      "pipeline_tag": "text-generation"
-    },
-    {
-      "model_id": "Xylolabs/Qwen3-4B-MLX-4bit",
-      "last_modified": "2026-12-06T05:06:25.000Z",
-      "likes": 0,
-      "downloads": 72,
-      "pipeline_tag": "text-generation"
-    },
-    {
-      "model_id": "HichTala/draw2-glvi",
-      "last_modified": "2026-12-06T05:06:25.000Z",
+      "model_id": "ood-lab/continual-learning-checkpoints-2",
+      "last_modified": "2026-12-06T14:57:20.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "unknown"
     },
     {
-      "model_id": "eric-z2/Qwen2.5-7B-Instruct-ES-generated-by-gpt4o-seed_42",
-      "last_modified": "2026-12-06T05:06:25.000Z",
+      "model_id": "yoavgurarieh/fb-gpt-oss-20b-redline",
+      "last_modified": "2026-12-06T14:57:16.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "unknown"
     },
     {
-      "model_id": "Xylolabs/Qwen3-4B-Instruct-2507-MLX-8bit",
-      "last_modified": "2026-12-06T05:06:23.000Z",
+      "model_id": "LamTNguyen/m2-cont-probe-100k-150k",
+      "last_modified": "2026-12-06T14:57:15.000Z",
       "likes": 0,
-      "downloads": 102,
-      "pipeline_tag": "text-generation"
-    },
-    {
-      "model_id": "KaMeLoTmArMoT/parakeet-v5-checkpoints",
-      "last_modified": "2026-12-06T05:06:23.000Z",
-      "likes": 0,
-      "downloads": 231,
+      "downloads": 0,
       "pipeline_tag": "unknown"
     },
     {
-      "model_id": "perkedelkentang/mbg-indobert",
-      "last_modified": "2026-12-06T05:06:23.000Z",
+      "model_id": "Morphary/Almora1-14B",
+      "last_modified": "2026-12-06T14:57:15.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "SJTU-DAI-Sys/GLM-5.3-Flash-DFlux",
+      "last_modified": "2026-12-06T14:57:13.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "ood-lab/cl-relay-dtn-ex34",
+      "last_modified": "2026-12-06T14:57:10.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "ood-lab/cl-relay-dtn-ex26",
+      "last_modified": "2026-12-06T14:57:08.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "roger33303/halo-gpt-oss-20b-eu-ai-act-gap-sft-lora-v7",
+      "last_modified": "2026-12-06T14:57:08.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "ood-lab/cl-relay-dtn-ex35",
+      "last_modified": "2026-12-06T14:57:04.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "elrashid/Llama-3.1-8B-Instruct-refusal-probe",
+      "last_modified": "2026-12-06T14:56:58.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "Tanvir106/TokenCal-Q1-Research",
+      "last_modified": "2026-12-06T14:56:52.000Z",
       "likes": 1,
       "downloads": 0,
-      "pipeline_tag": "text-classification"
+      "pipeline_tag": "unknown"
     },
     {
-      "model_id": "TopgunM/Video_2",
-      "last_modified": "2026-12-06T05:06:21.000Z",
+      "model_id": "Thengbeo/titi-bot",
+      "last_modified": "2026-12-06T14:56:52.000Z",
+      "likes": 1,
+      "downloads": 739,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "yoavgurarieh/fb-qwen3-8b-acctrace",
+      "last_modified": "2026-12-06T14:56:47.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "unknown"
     },
     {
-      "model_id": "Xylolabs/Qwen3-4B-Instruct-2507-MLX-4bit",
-      "last_modified": "2026-12-06T05:06:21.000Z",
-      "likes": 1,
-      "downloads": 302,
-      "pipeline_tag": "text-generation"
-    },
-    {
-      "model_id": "Xylolabs/Qwen3-4B-Base-MLX-8bit",
-      "last_modified": "2026-12-06T05:06:19.000Z",
+      "model_id": "ood-lab/cl-relay-dtn-ex32",
+      "last_modified": "2026-12-06T14:56:46.000Z",
       "likes": 0,
-      "downloads": 55,
-      "pipeline_tag": "text-generation"
+      "downloads": 0,
+      "pipeline_tag": "unknown"
     },
     {
-      "model_id": "Xylolabs/Qwen3-4B-Base-MLX-4bit",
-      "last_modified": "2026-12-06T05:06:18.000Z",
+      "model_id": "GJMGIM/mist-nextqa-checkpoint",
+      "last_modified": "2026-12-06T14:56:39.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "yoavgurarieh/fb-qwen3-8b-misc",
+      "last_modified": "2026-12-06T14:56:34.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "tensorkelechi/krea2-style-lora",
+      "last_modified": "2026-12-06T14:56:33.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "resiondy/moe-1.4b-v2-state",
+      "last_modified": "2026-12-06T14:56:31.000Z",
       "likes": 1,
-      "downloads": 79,
-      "pipeline_tag": "text-generation"
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "quantum-suite/Qwen-Image-2.1-Quantum-MLX",
+      "last_modified": "2026-12-06T14:56:26.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "text-to-image"
+    },
+    {
+      "model_id": "Kai9987kai/SONAPSE-SUPERMIX-OMEGACORE",
+      "last_modified": "2026-12-06T14:56:18.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
     }
   ]
 }
