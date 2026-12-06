@@ -1,20 +1,15 @@
 {
   "metadata": {
     "domain": "infra",
-    "generated_at": "2026-12-05T23:39:58.168583+00:00",
+    "generated_at": "2026-12-06T05:06:43.357752+00:00",
     "total_items": 4,
     "schema_version": "1.0.0"
   },
   "providers": [
     {
       "provider": "OpenAI",
-      "overall_status": "Partial System Degradation",
+      "overall_status": "All Systems Operational",
       "active_incidents": [
-        {
-          "name": "Elevated errors in ChatGPT conversations",
-          "status": "monitoring",
-          "impact": "minor"
-        },
         {
           "name": "Intermittent errors starting and resuming Codex Cloud tasks",
           "status": "monitoring",
