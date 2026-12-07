@@ -1,7 +1,7 @@
 {
   "metadata": {
     "domain": "infra",
-    "generated_at": "2026-12-07T05:32:12.614501+00:00",
+    "generated_at": "2026-12-07T18:00:39.331811+00:00",
     "total_items": 4,
     "schema_version": "1.0.0"
   },
@@ -9,18 +9,7 @@
     {
       "provider": "OpenAI",
       "overall_status": "All Systems Operational",
-      "active_incidents": [
-        {
-          "name": "Elevated errors with ChatGPT conversations",
-          "status": "monitoring",
-          "impact": "minor"
-        },
-        {
-          "name": "Intermittent errors starting and resuming Codex Cloud tasks",
-          "status": "monitoring",
-          "impact": "none"
-        }
-      ]
+      "active_incidents": []
     },
     {
       "provider": "Anthropic",
@@ -36,6 +25,11 @@
       "provider": "Cloudflare",
       "overall_status": "Partially Degraded Service",
       "active_incidents": [
+        {
+          "name": "Cloudflare Network Interconnect Performance Issues",
+          "status": "monitoring",
+          "impact": "minor"
+        },
         {
           "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
           "status": "identified",
