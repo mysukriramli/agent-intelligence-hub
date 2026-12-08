@@ -1,8 +1,11 @@
 # openFDA Drug Enforcement & Recall Wire
 ## Recent Medical Recalls
 
+- **[Class II] Breckenridge Pharmaceutical, Inc.**: Presence of Foreign Substance: metal contamination identified as austenitic stainless steel (Reported: 20261202)
+- **[Class II] American Health Packaging**: Defective Container: card seal defects (weak/nonexistent seals), leading to the tablets falling out of their cavities. (Reported: 20261202)
 - **[Class II] Advanced Cosmetic Research Laboratories, Inc.**: CGMP Deviations (Reported: 20261125)
 - **[Class II] Teva Pharmaceuticals USA, Inc**: Product Mix-up: 50mg Dasatinib tablets found in two bottles of Dasatinib 100mg tablets. (Reported: 20261125)
+- **[Class I] Eugia US LLC**: Presence of Particulate Matter: identified as glass (Reported: 20261125)
 - **[Class II] Unichem Pharmaceuticals USA Inc.**: Presence of Foreign Substance (Reported: 20261125)
 - **[Class II] SUN PHARMACEUTICAL INDUSTRIES INC**: Failed Dissolution Specifications: (OOS) results was observed for dissolution Test during the analysis performed at the 12month Stability (Reported: 20261125)
 - **[Not Yet Classified] LEESAR, INC**: Lack of Assurance of Steriliry: FDA inspection (Reported: 20261125)
@@ -18,6 +21,3 @@
 - **[Class II] SUN PHARMACEUTICAL INDUSTRIES INC**: Failed Dissolution Specifications (Reported: 20261118)
 - **[Class II] ORL Labs LLC**: Cross-contamination: The firm was notified by the FDA of sampling results which found the presence of progesterone, estradiol, or dehydroepiandrosterone (DHEA) (Reported: 20261118)
 - **[Class II] ORL Labs LLC**: Cross-contamination: The firm was notified by the FDA of sampling results which found the presence of progesterone, estradiol, or dehydroepiandrosterone (DHEA) (Reported: 20261118)
-- **[Class II] Victory Medical Center Pharmacy**: Lack of Processing Controls (Reported: 20261111)
-- **[Class II] Victory Medical Center Pharmacy**: Lack of Processing Controls (Reported: 20261111)
-- **[Class II] Victory Medical Center Pharmacy**: Lack of Processing Controls (Reported: 20261111)

@@ -1,11 +1,27 @@
 {
   "metadata": {
     "domain": "fda",
-    "generated_at": "2026-12-07T18:00:39.445135+00:00",
+    "generated_at": "2026-12-08T09:14:04.505322+00:00",
     "total_items": 20,
     "schema_version": "1.0.0"
   },
   "recalls": [
+    {
+      "recall_number": "D-0194-2027",
+      "recalling_firm": "Breckenridge Pharmaceutical, Inc.",
+      "product_description": "Propranolol Hydrochloride, 60 mg, Extended-Release Capsules, USP, 100-count bottles, Rx only, Manufactured by: Adare Pharmaceuticals Inc., Vandalia, OH 04377; Distributed by: Breckenridge Pharmaceutical, Inc., Berkeley Heights, NJ 07922. NDC: 51991-817-01",
+      "reason_for_recall": "Presence of Foreign Substance: metal contamination identified as austenitic stainless steel",
+      "classification": "Class II",
+      "report_date": "20261202"
+    },
+    {
+      "recall_number": "D-0195-2027",
+      "recalling_firm": "American Health Packaging",
+      "product_description": "Oxycodone Hydrochloride Tablets, USP, 5 mg, 100 Tablets per carton (10 x 10 unit dose blister cards), Rx Only, Distributed by: American Health Packaging, Columbus, Ohio 43217.  NDC Carton: 68084-354-01; NDC Blister Card: 68084-354-11",
+      "reason_for_recall": "Defective Container: card seal defects (weak/nonexistent seals), leading to the tablets falling out of their cavities.",
+      "classification": "Class II",
+      "report_date": "20261202"
+    },
     {
       "recall_number": "D-0184-2027",
       "recalling_firm": "Advanced Cosmetic Research Laboratories, Inc.",
@@ -20,6 +36,14 @@
       "product_description": "Dasatinib Tablets, 100 mg, 30 Tablets per bottle, Rx only, Manufactured For: Teva Pharmaceuticals, Parsippany, NJ 07054.  NDC: 0480-5104-56",
       "reason_for_recall": "Product Mix-up: 50mg Dasatinib tablets found in two bottles of Dasatinib 100mg tablets.",
       "classification": "Class II",
+      "report_date": "20261125"
+    },
+    {
+      "recall_number": "D-0200-2027",
+      "recalling_firm": "Eugia US LLC",
+      "product_description": "Vancomycin Hydrochloride for Injection USP, 1.25 g per vial, 30 mL vials, packaged in cartons of 10 x 1.25 g Single-Dose Vials, Rx only, Manufactured in India for Eugia US LLC, E Windsor, NJ, 08520 Carton: NDC 55150-471-10, Vial: NDC 55150-471-01",
+      "reason_for_recall": "Presence of Particulate Matter: identified as glass",
+      "classification": "Class I",
       "report_date": "20261125"
     },
     {
@@ -141,30 +165,6 @@
       "reason_for_recall": "Cross-contamination: The firm was notified by the FDA of sampling results which found the presence of progesterone, estradiol, or dehydroepiandrosterone (DHEA)",
       "classification": "Class II",
       "report_date": "20261118"
-    },
-    {
-      "recall_number": "D-0145-2027",
-      "recalling_firm": "Victory Medical Center Pharmacy",
-      "product_description": "THYMOSIN ALPHA-1 (MDV) 3MG/ML **5ML**, VMC, Victory Medical Center Pharmacy, Austin, Texas",
-      "reason_for_recall": "Lack of Processing Controls",
-      "classification": "Class II",
-      "report_date": "20261111"
-    },
-    {
-      "recall_number": "D-0122-2027",
-      "recalling_firm": "Victory Medical Center Pharmacy",
-      "product_description": "CAGRILINTIDE/GLYCINE/B12 (MDV) 3.75/5/1MG/ML **1ML**, VMC, Victory Medical Center Pharmacy, Austin, Texas",
-      "reason_for_recall": "Lack of Processing Controls",
-      "classification": "Class II",
-      "report_date": "20261111"
-    },
-    {
-      "recall_number": "D-0125-2027",
-      "recalling_firm": "Victory Medical Center Pharmacy",
-      "product_description": "CJC-1295/IPAMORELIN (MDV) 2/2MG/ML **5ML**, VMC, Victory Medical Center Pharmacy, Austin, Texas",
-      "reason_for_recall": "Lack of Processing Controls",
-      "classification": "Class II",
-      "report_date": "20261111"
     }
   ]
 }

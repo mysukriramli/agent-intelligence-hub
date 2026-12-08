@@ -1,0 +1,185 @@
+{
+  "metadata": {
+    "domain": "openweights",
+    "generated_at": "2026-12-08T09:14:04.658284+00:00",
+    "total_items": 25,
+    "schema_version": "1.0.0"
+  },
+  "models": [
+    {
+      "model_id": "wckwan/Alfworld-Qwen3-8B-bstale-ngu-s1000-mb1024-ch028",
+      "last_modified": "2026-12-08T09:14:03.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "stdstu123/Lynnreal-Omni-2-flash",
+      "last_modified": "2026-12-08T09:14:03.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "makromaksym/chess-loop-128-nvfp4",
+      "last_modified": "2026-12-08T09:14:02.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "mradermacher/SAMTok-v2-27B-GGUF",
+      "last_modified": "2026-12-08T09:14:02.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "neronain/Qwen4-35B-A3B-Uncensored-TH-FP8",
+      "last_modified": "2026-12-08T09:14:00.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "image-text-to-text"
+    },
+    {
+      "model_id": "postech-lst/mfg-tsfm-checkpoints",
+      "last_modified": "2026-12-08T09:13:58.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "slantie/FedDETR-runs",
+      "last_modified": "2026-12-08T09:13:56.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "mradermacher/Qwen4-35B-A3B-Rebel-Think-GGUF",
+      "last_modified": "2026-12-08T09:13:56.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "mradermacher/Saetbyeol-30B-i1-GGUF",
+      "last_modified": "2026-12-08T09:13:53.000Z",
+      "likes": 1,
+      "downloads": 0,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "rocky250/neuroScience",
+      "last_modified": "2026-12-08T09:13:49.000Z",
+      "likes": 1,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "AdaptiveChunking/beetle-hnet125m-monolingual-fineweb-2b-tur-a-s0",
+      "last_modified": "2026-12-08T09:13:49.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "vttanhdv/tammy-intent-qwen3-4b-v3.2",
+      "last_modified": "2026-12-08T09:13:46.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "wckwan/Alfworld-Qwen3-8B-AFPush-s1000-mb1024-ch028-t1stage",
+      "last_modified": "2026-12-08T09:13:42.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "stdstu123/Lynnreal-Omni-2-upscale-Regenerate",
+      "last_modified": "2026-12-08T09:13:39.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "video-to-video"
+    },
+    {
+      "model_id": "opencover/ataraxos-runs",
+      "last_modified": "2026-12-08T09:13:37.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "AdaptiveChunking/beetle-hnet125m-monolingual-fineweb-2b-eng-a-s0",
+      "last_modified": "2026-12-08T09:13:36.000Z",
+      "likes": 1,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "ood-lab/cl-relay-dtn-ex26",
+      "last_modified": "2026-12-08T09:13:35.000Z",
+      "likes": 2,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "B0111/model-merging-research",
+      "last_modified": "2026-12-08T09:13:34.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "zxcgvbgfdg/MyAwesomeModel-TestRepo",
+      "last_modified": "2026-12-08T09:13:34.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "feature-extraction"
+    },
+    {
+      "model_id": "talkyon/scribis_models",
+      "last_modified": "2026-12-08T09:13:32.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "image-to-video"
+    },
+    {
+      "model_id": "reneeice/zf3-1e444d10",
+      "last_modified": "2026-12-08T09:13:32.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "electroglyph/Qwen4-35B-A3B-uncensored4",
+      "last_modified": "2026-12-08T09:13:26.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "ood-lab/cl-relay-dtn-ex34",
+      "last_modified": "2026-12-08T09:13:25.000Z",
+      "likes": 3,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "MuseCarlosia/my-lora-model",
+      "last_modified": "2026-12-08T09:13:22.000Z",
+      "likes": 4,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "tvxnol/avx",
+      "last_modified": "2026-12-08T09:13:21.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    }
+  ]
+}
