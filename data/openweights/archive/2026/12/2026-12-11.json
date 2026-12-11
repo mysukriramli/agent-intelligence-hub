@@ -1,0 +1,185 @@
+{
+  "metadata": {
+    "domain": "openweights",
+    "generated_at": "2026-12-11T13:01:52.228730+00:00",
+    "total_items": 25,
+    "schema_version": "1.0.0"
+  },
+  "models": [
+    {
+      "model_id": "smart-force/xandra-training-state",
+      "last_modified": "2026-12-11T13:01:49.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "Octavian123/civit3",
+      "last_modified": "2026-12-11T13:01:47.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "geocketa/DeityKulou",
+      "last_modified": "2026-12-11T13:01:47.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "geocketa/angelomaiota",
+      "last_modified": "2026-12-11T13:01:46.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "khtsly/i-sft-stage-a3",
+      "last_modified": "2026-12-11T13:01:44.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "geocketa/etude2k",
+      "last_modified": "2026-12-11T13:01:43.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "yuu1ch13/Musasabi-27B",
+      "last_modified": "2026-12-11T13:01:41.000Z",
+      "likes": 2,
+      "downloads": 0,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "Syed110-3/karachi-aqi-predictor",
+      "last_modified": "2026-12-11T13:01:40.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "ood-lab/cl-relay-dtn-ex34",
+      "last_modified": "2026-12-11T13:01:40.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "wckwan/WebShop-Olmo3-7B-bstale-dapo-nostd-s2000-mb256-ch028-t1stage",
+      "last_modified": "2026-12-11T13:01:38.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "ryaluous/Neocosplayer",
+      "last_modified": "2026-12-11T13:01:37.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "geocketa/ein1phantom798",
+      "last_modified": "2026-12-11T13:01:37.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "ryaluous/YukinoNezumi",
+      "last_modified": "2026-12-11T13:01:32.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "TeskesLab/Liberation-Qwen3.5-9B",
+      "last_modified": "2026-12-11T13:01:30.000Z",
+      "likes": 1,
+      "downloads": 189,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "zoarag/mun4470",
+      "last_modified": "2026-12-11T13:01:29.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "mradermacher/MasryGPT-Chat-1.5B-GGUF",
+      "last_modified": "2026-12-11T13:01:25.000Z",
+      "likes": 0,
+      "downloads": 493,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "mradermacher/MasryGPT-Chat-1.5B-i1-GGUF",
+      "last_modified": "2026-12-11T13:01:12.000Z",
+      "likes": 0,
+      "downloads": 337,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "zoarag/kuriou44595",
+      "last_modified": "2026-12-11T13:01:11.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "Jemhae/Golem_tower",
+      "last_modified": "2026-12-11T13:01:10.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "zoarag/NXMZ",
+      "last_modified": "2026-12-11T13:01:08.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "nolimitsxl/osusu-asr",
+      "last_modified": "2026-12-11T13:01:02.000Z",
+      "likes": 0,
+      "downloads": 160,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "zoarag/00x09901",
+      "last_modified": "2026-12-11T13:00:59.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "ppegiosk/gello_tube_vrhil_hilseg_ckptstats_masktrue_dexil_epoch3_rank32",
+      "last_modified": "2026-12-11T13:00:56.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "amrsobhy/inkling2-mini-looped-tuned-lens",
+      "last_modified": "2026-12-11T13:00:55.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "reneeice/lat8yujtkm",
+      "last_modified": "2026-12-11T13:00:53.000Z",
+      "likes": 0,
+      "downloads": 10057,
+      "pipeline_tag": "unknown"
+    }
+  ]
+}

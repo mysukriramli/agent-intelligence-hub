@@ -1,185 +1,185 @@
 {
   "metadata": {
     "domain": "openweights",
-    "generated_at": "2026-12-10T21:43:15.054921+00:00",
+    "generated_at": "2026-12-11T13:01:52.228730+00:00",
     "total_items": 25,
     "schema_version": "1.0.0"
   },
   "models": [
     {
-      "model_id": "GlucoseDao/face-expression-emotiefflib",
-      "last_modified": "2026-12-10T21:43:07.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "giorgettino/Specialist-ai",
-      "last_modified": "2026-12-10T21:43:06.000Z",
-      "likes": 1,
-      "downloads": 12600,
-      "pipeline_tag": "text-generation"
-    },
-    {
-      "model_id": "LABR-PEFT-Sent-Benchmark/CAMeLBERT_qdora_1000-shot_seed_42",
-      "last_modified": "2026-12-10T21:43:06.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "daruokta/bifocalgemma-4it-4it",
-      "last_modified": "2026-12-10T21:43:02.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "Thengbeo/titi-bot",
-      "last_modified": "2026-12-10T21:43:00.000Z",
-      "likes": 1,
-      "downloads": 739,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "AlignmentPersona/ap-qwen3-4b-prefix_eval-arm_0ac08e-s0",
-      "last_modified": "2026-12-10T21:43:00.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "Kammi228/kammii-user-loras",
-      "last_modified": "2026-12-10T21:42:54.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "MOSSImageclora55/v37_nitocris_FGO",
-      "last_modified": "2026-12-10T21:42:50.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
       "model_id": "smart-force/xandra-training-state",
-      "last_modified": "2026-12-10T21:42:48.000Z",
+      "last_modified": "2026-12-11T13:01:49.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "unknown"
     },
     {
-      "model_id": "ultemica/irodori-tts-v5-small",
-      "last_modified": "2026-12-10T21:42:47.000Z",
+      "model_id": "Octavian123/civit3",
+      "last_modified": "2026-12-11T13:01:47.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "unknown"
     },
     {
-      "model_id": "AlihanCelik/arac-ustasi-ai",
-      "last_modified": "2026-12-10T21:42:43.000Z",
+      "model_id": "geocketa/DeityKulou",
+      "last_modified": "2026-12-11T13:01:47.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "unknown"
     },
     {
-      "model_id": "RoBorg/anime-face-hrnetv2-onnx",
-      "last_modified": "2026-12-10T21:42:39.000Z",
+      "model_id": "geocketa/angelomaiota",
+      "last_modified": "2026-12-11T13:01:46.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "unknown"
     },
     {
-      "model_id": "bubskee/persona-geology-adapters-9b-p2",
-      "last_modified": "2026-12-10T21:42:34.000Z",
+      "model_id": "khtsly/i-sft-stage-a3",
+      "last_modified": "2026-12-11T13:01:44.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "unknown"
     },
     {
-      "model_id": "Tonic/halo-kernel-w-sft-v2-merged",
-      "last_modified": "2026-12-10T21:42:33.000Z",
+      "model_id": "geocketa/etude2k",
+      "last_modified": "2026-12-11T13:01:43.000Z",
       "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "yuu1ch13/Musasabi-27B",
+      "last_modified": "2026-12-11T13:01:41.000Z",
+      "likes": 2,
       "downloads": 0,
       "pipeline_tag": "text-generation"
     },
     {
-      "model_id": "Tonic/halo-ws-f-materialized-x",
-      "last_modified": "2026-12-10T21:42:32.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "text-generation"
-    },
-    {
-      "model_id": "shahdKhaled21/mmcqa-ft-final-std-dora-r64-full-ep3",
-      "last_modified": "2026-12-10T21:42:31.000Z",
+      "model_id": "Syed110-3/karachi-aqi-predictor",
+      "last_modified": "2026-12-11T13:01:40.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "unknown"
     },
     {
-      "model_id": "Tonic/halo-kernel-w-sft-v2",
-      "last_modified": "2026-12-10T21:42:31.000Z",
+      "model_id": "ood-lab/cl-relay-dtn-ex34",
+      "last_modified": "2026-12-11T13:01:40.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "unknown"
     },
     {
-      "model_id": "Tonic/halo-kernel-w-sft-fast-merged",
-      "last_modified": "2026-12-10T21:42:29.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "text-generation"
-    },
-    {
-      "model_id": "Tonic/halo-ws-f-materialized-v2",
-      "last_modified": "2026-12-10T21:42:28.000Z",
-      "likes": 0,
-      "downloads": 62,
-      "pipeline_tag": "text-generation"
-    },
-    {
-      "model_id": "Tonic/halo-ws-f-sft-v2",
-      "last_modified": "2026-12-10T21:42:27.000Z",
+      "model_id": "wckwan/WebShop-Olmo3-7B-bstale-dapo-nostd-s2000-mb256-ch028-t1stage",
+      "last_modified": "2026-12-11T13:01:38.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "unknown"
     },
     {
-      "model_id": "Tonic/halo-ws-f-demo-ckpt100",
-      "last_modified": "2026-12-10T21:42:25.000Z",
-      "likes": 0,
-      "downloads": 76,
-      "pipeline_tag": "text-generation"
-    },
-    {
-      "model_id": "Tonic/halo-ws-f-demo-final",
-      "last_modified": "2026-12-10T21:42:24.000Z",
-      "likes": 0,
-      "downloads": 75,
-      "pipeline_tag": "text-generation"
-    },
-    {
-      "model_id": "was98105/Llama-3.2-3B-selfloop-a2-v3",
-      "last_modified": "2026-12-10T21:42:24.000Z",
+      "model_id": "ryaluous/Neocosplayer",
+      "last_modified": "2026-12-11T13:01:37.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "unknown"
     },
     {
-      "model_id": "Tonic/halo-kernel-ziburu-large-bit-grpo-wc-r35-s90417-a0p5",
-      "last_modified": "2026-12-10T21:42:23.000Z",
+      "model_id": "geocketa/ein1phantom798",
+      "last_modified": "2026-12-11T13:01:37.000Z",
       "likes": 0,
       "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "ryaluous/YukinoNezumi",
+      "last_modified": "2026-12-11T13:01:32.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "TeskesLab/Liberation-Qwen3.5-9B",
+      "last_modified": "2026-12-11T13:01:30.000Z",
+      "likes": 1,
+      "downloads": 189,
       "pipeline_tag": "text-generation"
     },
     {
-      "model_id": "Tonic/halo-kernel-ziburu-large-bit-grpo-wc-r35-s90417-a0",
-      "last_modified": "2026-12-10T21:42:22.000Z",
+      "model_id": "zoarag/mun4470",
+      "last_modified": "2026-12-11T13:01:29.000Z",
       "likes": 0,
       "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "mradermacher/MasryGPT-Chat-1.5B-GGUF",
+      "last_modified": "2026-12-11T13:01:25.000Z",
+      "likes": 0,
+      "downloads": 493,
       "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "mradermacher/MasryGPT-Chat-1.5B-i1-GGUF",
+      "last_modified": "2026-12-11T13:01:12.000Z",
+      "likes": 0,
+      "downloads": 337,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "zoarag/kuriou44595",
+      "last_modified": "2026-12-11T13:01:11.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "Jemhae/Golem_tower",
+      "last_modified": "2026-12-11T13:01:10.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "zoarag/NXMZ",
+      "last_modified": "2026-12-11T13:01:08.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "nolimitsxl/osusu-asr",
+      "last_modified": "2026-12-11T13:01:02.000Z",
+      "likes": 0,
+      "downloads": 160,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "zoarag/00x09901",
+      "last_modified": "2026-12-11T13:00:59.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "ppegiosk/gello_tube_vrhil_hilseg_ckptstats_masktrue_dexil_epoch3_rank32",
+      "last_modified": "2026-12-11T13:00:56.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "amrsobhy/inkling2-mini-looped-tuned-lens",
+      "last_modified": "2026-12-11T13:00:55.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "reneeice/lat8yujtkm",
+      "last_modified": "2026-12-11T13:00:53.000Z",
+      "likes": 0,
+      "downloads": 10057,
+      "pipeline_tag": "unknown"
     }
   ]
 }
