@@ -1,7 +1,7 @@
 {
   "metadata": {
     "domain": "infra",
-    "generated_at": "2026-12-11T13:01:51.802275+00:00",
+    "generated_at": "2026-12-12T09:00:24.525902+00:00",
     "total_items": 4,
     "schema_version": "1.0.0"
   },
@@ -9,13 +9,7 @@
     {
       "provider": "OpenAI",
       "overall_status": "All Systems Operational",
-      "active_incidents": [
-        {
-          "name": "Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work",
-          "status": "monitoring",
-          "impact": "minor"
-        }
-      ]
+      "active_incidents": []
     },
     {
       "provider": "Anthropic",
