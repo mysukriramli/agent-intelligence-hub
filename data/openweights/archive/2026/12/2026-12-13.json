@@ -1,0 +1,185 @@
+{
+  "metadata": {
+    "domain": "openweights",
+    "generated_at": "2026-12-13T03:38:48.121357+00:00",
+    "total_items": 25,
+    "schema_version": "1.0.0"
+  },
+  "models": [
+    {
+      "model_id": "aryan3212/clae-checkpoints",
+      "last_modified": "2026-12-13T03:38:46.000Z",
+      "likes": 0,
+      "downloads": 358,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "bubskee/persona-geology-adapters-9b",
+      "last_modified": "2026-12-13T03:38:44.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "DanyaVoredom/DanyLLM-4B-GGUF",
+      "last_modified": "2026-12-13T03:38:44.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "localized-ft/Qwen3-5-9B-german-city-names-ia-s3",
+      "last_modified": "2026-12-13T03:38:36.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "mremila/llama2-7b-bt8k-algn-seam-author-fmt-sp_sp_sp-sd1.0-hb5.0-s1000",
+      "last_modified": "2026-12-13T03:38:32.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "DevHunterAI/cakir-v2-training",
+      "last_modified": "2026-12-13T03:38:31.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "HenryYHW/TriDrive-ICML27",
+      "last_modified": "2026-12-13T03:38:30.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "bubskee/persona-geology-optimizers-9b",
+      "last_modified": "2026-12-13T03:38:24.000Z",
+      "likes": 1,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "makromaksym/chess-loop-128-nvfp4",
+      "last_modified": "2026-12-13T03:38:22.000Z",
+      "likes": 2,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "duongtestda/temping_data_dan",
+      "last_modified": "2026-12-13T03:38:21.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "shionari/all-public",
+      "last_modified": "2026-12-13T03:38:21.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "smart-force/xandra-training-state",
+      "last_modified": "2026-12-13T03:38:18.000Z",
+      "likes": 1,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "aidansbrown/coastaltreemodels",
+      "last_modified": "2026-12-13T03:38:10.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "object-detection"
+    },
+    {
+      "model_id": "Octavian123/civit3",
+      "last_modified": "2026-12-13T03:38:06.000Z",
+      "likes": 1,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "mensaprodigy/Qwen4-35B-A3B-oQ6e-BF16-PLE-BF16-MTP",
+      "last_modified": "2026-12-13T03:38:01.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "image-text-to-text"
+    },
+    {
+      "model_id": "lamshiu/reiko-v15-moss-ft3000-lora",
+      "last_modified": "2026-12-13T03:37:38.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "Vxtzq/Crowd-v1.5",
+      "last_modified": "2026-12-13T03:37:30.000Z",
+      "likes": 6,
+      "downloads": 60659,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "evan1liu/omnicodec-weights",
+      "last_modified": "2026-12-13T03:37:24.000Z",
+      "likes": 1,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "quant-mind/Swift-Qwen4-35B-A3B-Dflash2-Agent",
+      "last_modified": "2026-12-13T03:37:20.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "BlairQ/qwen4-35b-a3b-idiotsavant",
+      "last_modified": "2026-12-13T03:37:15.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "image-text-to-text"
+    },
+    {
+      "model_id": "QUASAR-QAT/Swift-Qwen4-35B-A3B-GGUF",
+      "last_modified": "2026-12-13T03:37:13.000Z",
+      "likes": 2,
+      "downloads": 0,
+      "pipeline_tag": "image-text-to-text"
+    },
+    {
+      "model_id": "jssaluja/sravaani-molab-diag-test",
+      "last_modified": "2026-12-13T03:37:07.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "ComfyCloudModel/Moss-Image",
+      "last_modified": "2026-12-13T03:37:06.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "imAnonimous/freellmapi-backup",
+      "last_modified": "2026-12-13T03:36:54.000Z",
+      "likes": 1,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "Xavrir/beo-tdt-0.6b-v1",
+      "last_modified": "2026-12-13T03:36:52.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "automatic-speech-recognition"
+    }
+  ]
+}
