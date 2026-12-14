@@ -1,15 +1,21 @@
 {
   "metadata": {
     "domain": "infra",
-    "generated_at": "2026-12-13T20:42:01.564395+00:00",
+    "generated_at": "2026-12-14T11:49:13.144441+00:00",
     "total_items": 4,
     "schema_version": "1.0.0"
   },
   "providers": [
     {
       "provider": "OpenAI",
-      "overall_status": "All Systems Operational",
-      "active_incidents": []
+      "overall_status": "Partial System Degradation",
+      "active_incidents": [
+        {
+          "name": "Elevated error rates in ChatGPT, Codex",
+          "status": "monitoring",
+          "impact": "minor"
+        }
+      ]
     },
     {
       "provider": "Anthropic",
@@ -19,13 +25,7 @@
     {
       "provider": "GitHub",
       "overall_status": "All Systems Operational",
-      "active_incidents": [
-        {
-          "name": "Incident with Webhooks",
-          "status": "monitoring",
-          "impact": "minor"
-        }
-      ]
+      "active_incidents": []
     },
     {
       "provider": "Cloudflare",

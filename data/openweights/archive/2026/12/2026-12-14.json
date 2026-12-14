@@ -1,0 +1,185 @@
+{
+  "metadata": {
+    "domain": "openweights",
+    "generated_at": "2026-12-14T11:49:13.555751+00:00",
+    "total_items": 25,
+    "schema_version": "1.0.0"
+  },
+  "models": [
+    {
+      "model_id": "ericng17/traffic-mtgnn-28cam",
+      "last_modified": "2026-12-14T11:49:12.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "nuveee/LIAMOSS",
+      "last_modified": "2026-12-14T11:49:12.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "alphaedge-ai/metaclip-2-worldwide-giant-378-slv-32768",
+      "last_modified": "2026-12-14T11:49:06.000Z",
+      "likes": 0,
+      "downloads": 26,
+      "pipeline_tag": "sentence-similarity"
+    },
+    {
+      "model_id": "whereismyusername/qwen3-vl-embedding-loss-ablations",
+      "last_modified": "2026-12-14T11:49:01.000Z",
+      "likes": 1,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "alphaedge-ai/metaclip-2-worldwide-giant-378-slv-16384",
+      "last_modified": "2026-12-14T11:49:00.000Z",
+      "likes": 0,
+      "downloads": 24,
+      "pipeline_tag": "sentence-similarity"
+    },
+    {
+      "model_id": "alphaedge-ai/metaclip-2-worldwide-giant-378-slk-32768",
+      "last_modified": "2026-12-14T11:48:54.000Z",
+      "likes": 0,
+      "downloads": 24,
+      "pipeline_tag": "sentence-similarity"
+    },
+    {
+      "model_id": "martaherce/vinoner-es",
+      "last_modified": "2026-12-14T11:48:53.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "token-classification"
+    },
+    {
+      "model_id": "alphaedge-ai/metaclip-2-worldwide-giant-378-slk-16384",
+      "last_modified": "2026-12-14T11:48:45.000Z",
+      "likes": 0,
+      "downloads": 21,
+      "pipeline_tag": "sentence-similarity"
+    },
+    {
+      "model_id": "smart-force/xandra-training-state",
+      "last_modified": "2026-12-14T11:48:43.000Z",
+      "likes": 1,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "amoghshakya/gale",
+      "last_modified": "2026-12-14T11:48:42.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "alphaedge-ai/metaclip-2-worldwide-giant-378-sin-32768",
+      "last_modified": "2026-12-14T11:48:38.000Z",
+      "likes": 0,
+      "downloads": 22,
+      "pipeline_tag": "sentence-similarity"
+    },
+    {
+      "model_id": "alphaedge-ai/metaclip-2-worldwide-giant-378-sin-16384",
+      "last_modified": "2026-12-14T11:48:31.000Z",
+      "likes": 0,
+      "downloads": 22,
+      "pipeline_tag": "sentence-similarity"
+    },
+    {
+      "model_id": "alphaedge-ai/metaclip-2-worldwide-giant-378-san-32768",
+      "last_modified": "2026-12-14T11:48:26.000Z",
+      "likes": 0,
+      "downloads": 25,
+      "pipeline_tag": "sentence-similarity"
+    },
+    {
+      "model_id": "BurakColakkadioglu/chromata-warp-minicpm5-1b-tpu",
+      "last_modified": "2026-12-14T11:48:22.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "alphaedge-ai/metaclip-2-worldwide-giant-378-san-16384",
+      "last_modified": "2026-12-14T11:48:20.000Z",
+      "likes": 0,
+      "downloads": 24,
+      "pipeline_tag": "sentence-similarity"
+    },
+    {
+      "model_id": "alphaedge-ai/metaclip-2-worldwide-giant-378-rus-32768",
+      "last_modified": "2026-12-14T11:48:14.000Z",
+      "likes": 0,
+      "downloads": 26,
+      "pipeline_tag": "sentence-similarity"
+    },
+    {
+      "model_id": "Saakinaa/opus-mt-en-ro-finetuned-en-to-ro",
+      "last_modified": "2026-12-14T11:48:14.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "thkim0305-SNU/Safety_Tuning-Ministral3-8B-Reasoning-GRPO-Small4-binary-lr1e-6-kl0.001-p15-k8-bnv4-step975",
+      "last_modified": "2026-12-14T11:48:10.000Z",
+      "likes": 1,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "hyu-nlp-eva-team-19/20261213_full-credit-bonus-centered_lr3e-6-warmup10_healthbench4500_qwen3-4b_s42_0to420",
+      "last_modified": "2026-12-14T11:48:08.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "alphaedge-ai/metaclip-2-worldwide-giant-378-rus-16384",
+      "last_modified": "2026-12-14T11:48:07.000Z",
+      "likes": 1,
+      "downloads": 27,
+      "pipeline_tag": "sentence-similarity"
+    },
+    {
+      "model_id": "alphaedge-ai/metaclip-2-worldwide-giant-378-ron-32768",
+      "last_modified": "2026-12-14T11:48:02.000Z",
+      "likes": 0,
+      "downloads": 26,
+      "pipeline_tag": "sentence-similarity"
+    },
+    {
+      "model_id": "alphaedge-ai/metaclip-2-worldwide-giant-378-ron-16384",
+      "last_modified": "2026-12-14T11:47:55.000Z",
+      "likes": 0,
+      "downloads": 23,
+      "pipeline_tag": "sentence-similarity"
+    },
+    {
+      "model_id": "alphaedge-ai/metaclip-2-worldwide-giant-378-pus-32768",
+      "last_modified": "2026-12-14T11:47:49.000Z",
+      "likes": 0,
+      "downloads": 23,
+      "pipeline_tag": "sentence-similarity"
+    },
+    {
+      "model_id": "alphaedge-ai/metaclip-2-worldwide-giant-378-pus-16384",
+      "last_modified": "2026-12-14T11:47:43.000Z",
+      "likes": 0,
+      "downloads": 30,
+      "pipeline_tag": "sentence-similarity"
+    },
+    {
+      "model_id": "cloverx-id/LuminaV-Optimizer",
+      "last_modified": "2026-12-14T11:47:42.000Z",
+      "likes": 2,
+      "downloads": 523,
+      "pipeline_tag": "unknown"
+    }
+  ]
+}
