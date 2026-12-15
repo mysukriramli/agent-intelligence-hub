@@ -1,6 +1,9 @@
 # openFDA Drug Enforcement & Recall Wire
 ## Recent Medical Recalls
 
+- **[Class II] Evaric Pharmaceuticals Inc.**: Discoloration:Four market complaints received concerning unusual tablet appearance, including light-yellow tablets with lighter-colored spots and discoloration. (Reported: 20261209)
+- **[Not Yet Classified] GLENMARK PHARMACEUTICALS INC**: Defective Container: Glass ampul shatters when being opened. (Reported: 20261209)
+- **[Class I] Game Changer Products, LLC**: Marketed Without an Approved NDA/ANDA: Tainted with sildenafil and acetaminophen. (Reported: 20261209)
 - **[Class II] Breckenridge Pharmaceutical, Inc.**: Presence of Foreign Substance: metal contamination identified as austenitic stainless steel (Reported: 20261202)
 - **[Class II] American Health Packaging**: Defective Container: card seal defects (weak/nonexistent seals), leading to the tablets falling out of their cavities. (Reported: 20261202)
 - **[Class II] Advanced Cosmetic Research Laboratories, Inc.**: CGMP Deviations (Reported: 20261125)
@@ -18,6 +21,3 @@
 - **[Class II] ORL Labs LLC**: Cross-contamination: The firm was notified by the FDA of sampling results which found the presence of progesterone, estradiol, or dehydroepiandrosterone (DHEA) (Reported: 20261118)
 - **[Class II] ORL Labs LLC**: Cross-contamination: The firm was notified by the FDA of sampling results which found the presence of progesterone, estradiol, or dehydroepiandrosterone (DHEA) (Reported: 20261118)
 - **[Class I] IBeautiStore.com**: Marketed without approved NDA/ANDA- FDA laboratory analysis found product to be tainted with undeclared ingredients: Dexamethasone, Diclofenac and Omeprazole. (Reported: 20261118)
-- **[Class II] SUN PHARMACEUTICAL INDUSTRIES INC**: Failed Dissolution Specifications (Reported: 20261118)
-- **[Class II] ORL Labs LLC**: Cross-contamination: The firm was notified by the FDA of sampling results which found the presence of progesterone, estradiol, or dehydroepiandrosterone (DHEA) (Reported: 20261118)
-- **[Class II] ORL Labs LLC**: Cross-contamination: The firm was notified by the FDA of sampling results which found the presence of progesterone, estradiol, or dehydroepiandrosterone (DHEA) (Reported: 20261118)

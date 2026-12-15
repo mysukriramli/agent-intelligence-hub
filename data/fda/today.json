@@ -1,11 +1,35 @@
 {
   "metadata": {
     "domain": "fda",
-    "generated_at": "2026-12-14T11:49:13.489803+00:00",
+    "generated_at": "2026-12-15T09:15:17.532357+00:00",
     "total_items": 20,
     "schema_version": "1.0.0"
   },
   "recalls": [
+    {
+      "recall_number": "D-0197-2027",
+      "recalling_firm": "Evaric Pharmaceuticals Inc.",
+      "product_description": "Pantoprazole Sodium Delayed Release Tablets, USP, 40 mg, 1000-count bottle, Rx only, Manufactured for: XL Care Pharmaceuticals, Inc. 242 South Culver Street, Suite 202, Lawrenceville, GA 30046. Manufactured by: Evaric Pharmaceuticals Inc., 155 Commerce Drive, Hauppauge, New York 11788, NDC 72865-230-10",
+      "reason_for_recall": "Discoloration:Four market complaints received concerning unusual tablet appearance, including light-yellow tablets with lighter-colored spots and discoloration.",
+      "classification": "Class II",
+      "report_date": "20261209"
+    },
+    {
+      "recall_number": "N/A",
+      "recalling_firm": "GLENMARK PHARMACEUTICALS INC",
+      "product_description": "Phytonadione Injectable Emulsion, USP, 10 mg/mL, 25 x 1 Single-Dose Ampuls, Rx only, For Intramuscular, Subcutaneous or Intravenous, Distributed by: Glenmark Pharmaceutical Inc., USA, Elmwood Park, NJ 07407.  NDC Outer Carton: 68462-758-25;  NDC Tray: 68462-758-05; NDC Ampul: 68462-758-01",
+      "reason_for_recall": "Defective Container: Glass ampul shatters when being opened.",
+      "classification": "Not Yet Classified",
+      "report_date": "20261209"
+    },
+    {
+      "recall_number": "D-0196-2027",
+      "recalling_firm": "Game Changer Products, LLC",
+      "product_description": "10 Day Forecast, 3200mg per capsule, Dietary Supplement, packaged in cards of 1 to 2 capsules per card, sold in various box configurations,  UPC 1 91645 85271 7",
+      "reason_for_recall": "Marketed Without an Approved NDA/ANDA: Tainted with sildenafil and acetaminophen.",
+      "classification": "Class I",
+      "report_date": "20261209"
+    },
     {
       "recall_number": "D-0194-2027",
       "recalling_firm": "Breckenridge Pharmaceutical, Inc.",
@@ -140,30 +164,6 @@
       "product_description": "UMARY Acido Hialuronico, also known as: \"New Hyaluronic Acid 850mg Sealed 30 Caps\", Suplemento Alimenticio, Contenido Neto: 30 capletas de 850 mg.",
       "reason_for_recall": "Marketed without approved NDA/ANDA- FDA laboratory analysis found product to be tainted with undeclared ingredients: Dexamethasone, Diclofenac and Omeprazole.",
       "classification": "Class I",
-      "report_date": "20261118"
-    },
-    {
-      "recall_number": "D-0174-2027",
-      "recalling_firm": "SUN PHARMACEUTICAL INDUSTRIES INC",
-      "product_description": "Lisdexamfetamine Dimesylate Capsules 40 mg, 100-count bottle, Rx Only, Manufactured by: Ohm Laboratories, New Brunswick, NJ 08901, Distributed by: Sun Pharmaceutical Industries, Inc., Cranbury, NJ 08512. NDC 57664-049-88.",
-      "reason_for_recall": "Failed Dissolution Specifications",
-      "classification": "Class II",
-      "report_date": "20261118"
-    },
-    {
-      "recall_number": "D-0179-2027",
-      "recalling_firm": "ORL Labs LLC",
-      "product_description": "Organic Oral Care Cinnamint Kids Mouthwash, 16.9 oz., ORL, ORL Labs, LLC, Scottsdale, Arizona, USA, 16.9 oz. UPC# #850006245468",
-      "reason_for_recall": "Cross-contamination: The firm was notified by the FDA of sampling results which found the presence of progesterone, estradiol, or dehydroepiandrosterone (DHEA)",
-      "classification": "Class II",
-      "report_date": "20261118"
-    },
-    {
-      "recall_number": "D-0175-2027",
-      "recalling_firm": "ORL Labs LLC",
-      "product_description": "ORL Organic Oral Care Bubblegum Kids natural toothpaste, 4 oz., ORL, Manufactured in USA, ORL LAbs, LLC, Scottsdale, Arizona, USA,  UPC# 850006245505",
-      "reason_for_recall": "Cross-contamination: The firm was notified by the FDA of sampling results which found the presence of progesterone, estradiol, or dehydroepiandrosterone (DHEA)",
-      "classification": "Class II",
       "report_date": "20261118"
     }
   ]
