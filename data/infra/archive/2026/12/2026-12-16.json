@@ -1,26 +1,15 @@
 {
   "metadata": {
     "domain": "infra",
-    "generated_at": "2026-12-16T05:27:01.565700+00:00",
+    "generated_at": "2026-12-16T16:32:27.458209+00:00",
     "total_items": 4,
     "schema_version": "1.0.0"
   },
   "providers": [
     {
       "provider": "OpenAI",
-      "overall_status": "Partial System Degradation",
-      "active_incidents": [
-        {
-          "name": "Some private plugin skills may not load in ChatGPT",
-          "status": "identified",
-          "impact": "minor"
-        },
-        {
-          "name": "Delays opening and sharing files in ChatGPT",
-          "status": "monitoring",
-          "impact": "minor"
-        }
-      ]
+      "overall_status": "All Systems Operational",
+      "active_incidents": []
     },
     {
       "provider": "Anthropic",
@@ -36,6 +25,11 @@
       "provider": "Cloudflare",
       "overall_status": "Partially Degraded Service",
       "active_incidents": [
+        {
+          "name": "Magic Transit packet loss in S\u00e3o Paulo",
+          "status": "identified",
+          "impact": "minor"
+        },
         {
           "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
           "status": "identified",
