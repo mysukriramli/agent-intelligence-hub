@@ -1,7 +1,7 @@
 {
   "metadata": {
     "domain": "infra",
-    "generated_at": "2026-12-15T09:15:17.374926+00:00",
+    "generated_at": "2026-12-16T05:27:01.565700+00:00",
     "total_items": 4,
     "schema_version": "1.0.0"
   },
@@ -10,6 +10,11 @@
       "provider": "OpenAI",
       "overall_status": "Partial System Degradation",
       "active_incidents": [
+        {
+          "name": "Some private plugin skills may not load in ChatGPT",
+          "status": "identified",
+          "impact": "minor"
+        },
         {
           "name": "Delays opening and sharing files in ChatGPT",
           "status": "monitoring",
