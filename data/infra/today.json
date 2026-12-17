@@ -1,7 +1,7 @@
 {
   "metadata": {
     "domain": "infra",
-    "generated_at": "2026-12-17T12:10:39.974681+00:00",
+    "generated_at": "2026-12-17T21:40:03.590028+00:00",
     "total_items": 4,
     "schema_version": "1.0.0"
   },
@@ -25,6 +25,16 @@
       "provider": "Cloudflare",
       "overall_status": "Partially Degraded Service",
       "active_incidents": [
+        {
+          "name": "Increased HTTP Response Times",
+          "status": "investigating",
+          "impact": "minor"
+        },
+        {
+          "name": "Network Performance Issues in Asia Pacific",
+          "status": "monitoring",
+          "impact": "minor"
+        },
         {
           "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
           "status": "identified",
