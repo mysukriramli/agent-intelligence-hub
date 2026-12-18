@@ -1,7 +1,7 @@
 {
   "metadata": {
     "domain": "infra",
-    "generated_at": "2026-12-17T21:40:03.590028+00:00",
+    "generated_at": "2026-12-18T03:27:24.112594+00:00",
     "total_items": 4,
     "schema_version": "1.0.0"
   },
@@ -9,7 +9,18 @@
     {
       "provider": "OpenAI",
       "overall_status": "All Systems Operational",
-      "active_incidents": []
+      "active_incidents": [
+        {
+          "name": "Elevated errors with ChatGPT Work conversations",
+          "status": "identified",
+          "impact": "none"
+        },
+        {
+          "name": "Issue creating new support requests",
+          "status": "monitoring",
+          "impact": "none"
+        }
+      ]
     },
     {
       "provider": "Anthropic",
@@ -27,7 +38,7 @@
       "active_incidents": [
         {
           "name": "Increased HTTP Response Times",
-          "status": "investigating",
+          "status": "identified",
           "impact": "minor"
         },
         {
