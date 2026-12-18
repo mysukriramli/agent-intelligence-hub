@@ -1,15 +1,21 @@
 {
   "metadata": {
     "domain": "infra",
-    "generated_at": "2026-12-18T11:50:04.224167+00:00",
+    "generated_at": "2026-12-18T17:11:41.712310+00:00",
     "total_items": 4,
     "schema_version": "1.0.0"
   },
   "providers": [
     {
       "provider": "OpenAI",
-      "overall_status": "All Systems Operational",
-      "active_incidents": []
+      "overall_status": "Partial System Degradation",
+      "active_incidents": [
+        {
+          "name": "Elevated errors across ChatGPT plans (Plus, Pro, Buiness, Team)",
+          "status": "investigating",
+          "impact": "minor"
+        }
+      ]
     },
     {
       "provider": "Anthropic",
