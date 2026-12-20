@@ -1,15 +1,21 @@
 {
   "metadata": {
     "domain": "infra",
-    "generated_at": "2026-12-19T20:45:34.122162+00:00",
+    "generated_at": "2026-12-20T03:01:38.380739+00:00",
     "total_items": 4,
     "schema_version": "1.0.0"
   },
   "providers": [
     {
       "provider": "OpenAI",
-      "overall_status": "All Systems Operational",
-      "active_incidents": []
+      "overall_status": "Partial System Outage",
+      "active_incidents": [
+        {
+          "name": "Elevated errors and latency across several APIs",
+          "status": "monitoring",
+          "impact": "major"
+        }
+      ]
     },
     {
       "provider": "Anthropic",
@@ -33,7 +39,7 @@
       "active_incidents": [
         {
           "name": "Network Performance Issues in S\u00e3o Paulo, Brazil",
-          "status": "investigating",
+          "status": "identified",
           "impact": "minor"
         },
         {
