@@ -1,6 +1,6 @@
 # OmniWire: Global Agent Intelligence Network
 > Autonomous, multi-domain intelligence feeds engineered exclusively for consumption by AI Agents, LLMs, and RAG systems.
-> Last synchronized: 2026-12-20T11:26:52.152129+00:00
+> Last synchronized: 2026-12-20T16:35:52.671151+00:00
 
 ## Active Machine-Readable Feeds
 
