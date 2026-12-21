@@ -1,170 +1,170 @@
 {
   "metadata": {
     "domain": "fda",
-    "generated_at": "2026-12-21T13:55:21.184240+00:00",
+    "generated_at": "2026-12-21T23:56:54.089579+00:00",
     "total_items": 20,
     "schema_version": "1.0.0"
   },
   "recalls": [
     {
-      "recall_number": "D-0197-2027",
-      "recalling_firm": "Evaric Pharmaceuticals Inc.",
-      "product_description": "Pantoprazole Sodium Delayed Release Tablets, USP, 40 mg, 1000-count bottle, Rx only, Manufactured for: XL Care Pharmaceuticals, Inc. 242 South Culver Street, Suite 202, Lawrenceville, GA 30046. Manufactured by: Evaric Pharmaceuticals Inc., 155 Commerce Drive, Hauppauge, New York 11788, NDC 72865-230-10",
-      "reason_for_recall": "Discoloration:Four market complaints received concerning unusual tablet appearance, including light-yellow tablets with lighter-colored spots and discoloration.",
-      "classification": "Class II",
-      "report_date": "20261209"
-    },
-    {
-      "recall_number": "N/A",
-      "recalling_firm": "GLENMARK PHARMACEUTICALS INC",
-      "product_description": "Phytonadione Injectable Emulsion, USP, 10 mg/mL, 25 x 1 Single-Dose Ampuls, Rx only, For Intramuscular, Subcutaneous or Intravenous, Distributed by: Glenmark Pharmaceutical Inc., USA, Elmwood Park, NJ 07407.  NDC Outer Carton: 68462-758-25;  NDC Tray: 68462-758-05; NDC Ampul: 68462-758-01",
-      "reason_for_recall": "Defective Container: Glass ampul shatters when being opened.",
-      "classification": "Not Yet Classified",
-      "report_date": "20261209"
-    },
-    {
-      "recall_number": "D-0196-2027",
-      "recalling_firm": "Game Changer Products, LLC",
-      "product_description": "10 Day Forecast, 3200mg per capsule, Dietary Supplement, packaged in cards of 1 to 2 capsules per card, sold in various box configurations,  UPC 1 91645 85271 7",
-      "reason_for_recall": "Marketed Without an Approved NDA/ANDA: Tainted with sildenafil and acetaminophen.",
-      "classification": "Class I",
-      "report_date": "20261209"
-    },
-    {
-      "recall_number": "D-0194-2027",
-      "recalling_firm": "Breckenridge Pharmaceutical, Inc.",
-      "product_description": "Propranolol Hydrochloride, 60 mg, Extended-Release Capsules, USP, 100-count bottles, Rx only, Manufactured by: Adare Pharmaceuticals Inc., Vandalia, OH 04377; Distributed by: Breckenridge Pharmaceutical, Inc., Berkeley Heights, NJ 07922. NDC: 51991-817-01",
-      "reason_for_recall": "Presence of Foreign Substance: metal contamination identified as austenitic stainless steel",
-      "classification": "Class II",
-      "report_date": "20261202"
-    },
-    {
-      "recall_number": "D-0195-2027",
-      "recalling_firm": "American Health Packaging",
-      "product_description": "Oxycodone Hydrochloride Tablets, USP, 5 mg, 100 Tablets per carton (10 x 10 unit dose blister cards), Rx Only, Distributed by: American Health Packaging, Columbus, Ohio 43217.  NDC Carton: 68084-354-01; NDC Blister Card: 68084-354-11",
-      "reason_for_recall": "Defective Container: card seal defects (weak/nonexistent seals), leading to the tablets falling out of their cavities.",
-      "classification": "Class II",
-      "report_date": "20261202"
-    },
-    {
-      "recall_number": "D-0184-2027",
-      "recalling_firm": "Advanced Cosmetic Research Laboratories, Inc.",
-      "product_description": "shield labs BODY ACNE WASH (benzoyl peroxide10%), 8.5 fl oz / 250 mL bottles, Distributed by Shield Skin LLC, Miami, FL 333130 UPC 1 991284 72073 2",
+      "recall_number": "D-0225-2027",
+      "recalling_firm": "EPM Packaging, Inc.",
+      "product_description": "Cefdinir 300MG, capsules, 20-count bottle (NDC 67296-1216-2), Rx only, Manufactured by: Rising Health LLC, Saddlebrook NJ, 07663; Distributed by: Redpharm Drug, Eden Prairie, MN 55344.",
       "reason_for_recall": "CGMP Deviations",
       "classification": "Class II",
-      "report_date": "20261125"
+      "report_date": "20261216"
     },
     {
-      "recall_number": "D-0193-2027",
-      "recalling_firm": "Teva Pharmaceuticals USA, Inc",
-      "product_description": "Dasatinib Tablets, 100 mg, 30 Tablets per bottle, Rx only, Manufactured For: Teva Pharmaceuticals, Parsippany, NJ 07054.  NDC: 0480-5104-56",
-      "reason_for_recall": "Product Mix-up: 50mg Dasatinib tablets found in two bottles of Dasatinib 100mg tablets.",
+      "recall_number": "D-0213-2027",
+      "recalling_firm": "EPM Packaging, Inc.",
+      "product_description": "Cefdinir, 300 mg capsules, 20 count, Rx only, Manufactured by: Alkem Laboratories Ltd, Mumbai, India; Distributed by: Northwind Pharmaceuticals, Indianapolis, IN; NDC: 82868-059-20",
+      "reason_for_recall": "CGMP Deviations",
       "classification": "Class II",
-      "report_date": "20261125"
+      "report_date": "20261216"
     },
     {
-      "recall_number": "D-0200-2027",
-      "recalling_firm": "Eugia US LLC",
-      "product_description": "Vancomycin Hydrochloride for Injection USP, 1.25 g per vial, 30 mL vials, packaged in cartons of 10 x 1.25 g Single-Dose Vials, Rx only, Manufactured in India for Eugia US LLC, E Windsor, NJ, 08520 Carton: NDC 55150-471-10, Vial: NDC 55150-471-01",
-      "reason_for_recall": "Presence of Particulate Matter: identified as glass",
-      "classification": "Class I",
-      "report_date": "20261125"
-    },
-    {
-      "recall_number": "D-0183-2027",
-      "recalling_firm": "Unichem Pharmaceuticals USA Inc.",
-      "product_description": "Amiodarone Hydrochloride Tablets, USP, 200 mg, 60 Tablets per bottle, Rx Only, Manufactured by: UNICHEM LABORATORIES LTD., Ind. Area, Meerut Road, Ghaziabad -201 003, India. Manufactured for: UNICHEM LABORATORIES (USA), INC., East Brunswick, NJ 08816.  NDC: 29300-359-16",
-      "reason_for_recall": "Presence of Foreign Substance",
+      "recall_number": "D-0216-2027",
+      "recalling_firm": "EPM Packaging, Inc.",
+      "product_description": "Cefadroxil, 500 mg capsules, 14 count bottle, Rx only, Manufactured By: Teva Pharmaceuticals Inc. North Wales, PA; Distributed by: Redpharm Drug INC, Eden Prairie, MN. (NDC 67296-2199-1)",
+      "reason_for_recall": "CGMP Deviations",
       "classification": "Class II",
-      "report_date": "20261125"
+      "report_date": "20261216"
     },
     {
-      "recall_number": "D-0187-2027",
-      "recalling_firm": "SUN PHARMACEUTICAL INDUSTRIES INC",
-      "product_description": "Sumatriptan and Naproxen Sodium Tablets, 85mg/500mg, 9-count bottle, Rx only, Northstar Healthcase Holdings Ltd., NDC 16714-891-01.",
-      "reason_for_recall": "Failed Dissolution Specifications: (OOS) results was observed for dissolution Test during the analysis performed at the 12month Stability",
+      "recall_number": "D-0218-2027",
+      "recalling_firm": "EPM Packaging, Inc.",
+      "product_description": "Cefuroxime Axetil 500 mg, 14 tablets, Rx only, Mfg: Alkem Laboratories Ltd, India, Distributed by: Redpharm Drug, Eden Prairie, MN 55344, NDC 67296-2168-7",
+      "reason_for_recall": "CGMP Deviations",
       "classification": "Class II",
-      "report_date": "20261125"
+      "report_date": "20261216"
     },
     {
-      "recall_number": "",
-      "recalling_firm": "LEESAR, INC",
-      "product_description": "Succinylcholine Chloride 120 mg/6mL, 20 mg/mL, 10 mL syringe, Rx Only, Injection for IV use, Leesar INC 2727 Winkler Ave Fort Meyers FL 33901, NDC 6898562991",
-      "reason_for_recall": "Lack of Assurance of Steriliry: FDA inspection",
-      "classification": "Not Yet Classified",
-      "report_date": "20261125"
-    },
-    {
-      "recall_number": "D-0186-2027",
-      "recalling_firm": "SUN PHARMACEUTICAL INDUSTRIES INC",
-      "product_description": "Sumatriptan and Naproxen Sodium Tablets, 85mg/500mg,9-count bottle,  Rx only, SUN PHARMA, NDC 47335-410-22.",
-      "reason_for_recall": "Failed Dissolution Specifications: (OOS) results was observed for dissolution Test during the analysis performed at the 12month Stability",
+      "recall_number": "D-0208-2027",
+      "recalling_firm": "EPM Packaging, Inc.",
+      "product_description": "Cefadroxil, 500 mg capsules, 20 count bottle, Rx only, Manufactured By: Lupin Limited Mandideep, India; Distributed by: Bryant Ranch, Burbank, CA 91504; NDC: 63629-9456-1.",
+      "reason_for_recall": "CGMP Deviations",
       "classification": "Class II",
-      "report_date": "20261125"
+      "report_date": "20261216"
     },
     {
-      "recall_number": "D-0190-2027",
-      "recalling_firm": "American Regent, Inc.",
-      "product_description": "Cyanocobalamin Injection, USP, 1,000 mcg/mL, 1 mL in a 2mL  Multiple-Dose Vial, Rx only, American Regent, Inc., Shirley, NY 11967, Pack NDC: 0517-0031-25, Vial NDC 0517-0031-01.",
-      "reason_for_recall": "Presence of Particulate Matter: presence of cellulose fiber",
+      "recall_number": "D-0202-2027",
+      "recalling_firm": "Granules Pharmaceuticals Inc.",
+      "product_description": "Prazosin Hydrochloride Capsules, USP, 2 mg, a) 100 capsules (NDC 76282-722-01) and b) 1000 capsules (NDC 76282-722-10) per bottle, Rx only, manufactured by: Granules Pharmaceuticals Inc., Chantilly, VA 20151; Manufactured for: Exelan Pharmaceuticals Inc., Boca Raton, FL 33432.",
+      "reason_for_recall": "CGMP Deviations; presence of Nitrosamine Drug Substance Related Impurity (NDSRI), N-nitroso-prazosin Impurity C, above the FDA acceptable intake limit.",
       "classification": "Class II",
-      "report_date": "20261125"
+      "report_date": "20261216"
     },
     {
-      "recall_number": "D-0188-2027",
-      "recalling_firm": "KM PHARMACEUTICAL CO., LTD.",
-      "product_description": "foamgle Mouthwash, Super Mint (Allantoin 0.05%), 50 ml/1.69 fl. oz per bottle, Manufacturer & Distributor: KM PHARMACEUTICAL Co., Ltd., 121 Pyeongtaekhang-ro, 268 beon-gil, Poseung-eup, Pyeongtaek, Gyeonggi 17953, South Korea.  NDC Carton: 50555-210-02; NDC Bottle:  50555-210-01",
-      "reason_for_recall": "cGMP Deviations.",
+      "recall_number": "D-0221-2027",
+      "recalling_firm": "EPM Packaging, Inc.",
+      "product_description": "Cephalexin 500mg, capsules, packaged in a) 10-count bottle (NDC 82868-095-10); and b) 30-count bottle (NDC 82868-095-30).; Repackaged from: Ascend Laboratories, Distributed By: Northwind Pharmaceuticals, Indianapolis, IN 46203",
+      "reason_for_recall": "CGMP Deviations",
       "classification": "Class II",
-      "report_date": "20261125"
+      "report_date": "20261216"
     },
     {
-      "recall_number": "D-0191-2027",
-      "recalling_firm": "B BRAUN MEDICAL INC",
-      "product_description": "Sterile Water for Injection, USP, 2000 mL, 2L Bag, B. Braun Medical Inc., Bethlehem, PA 18018 USA, NDC 0264-7385-50.",
-      "reason_for_recall": "Lack of Assurance of Sterility",
+      "recall_number": "D-0207-2027",
+      "recalling_firm": "EPM Packaging, Inc.",
+      "product_description": "Cefdinir, 300 mg capsules, 20 count, Rx only, Manufactured by: Alkem Laboratories Ltd, Mumbai, India; Distributed by: Bryant Ranch, Burbank, CA 91504, NDC: 63629-8968-01",
+      "reason_for_recall": "CGMP Deviations",
       "classification": "Class II",
-      "report_date": "20261125"
+      "report_date": "20261216"
     },
     {
-      "recall_number": "D-0176-2027",
-      "recalling_firm": "ORL Labs LLC",
-      "product_description": "ORL Organic Oral Care Cinnamint toothpaste, 4 oz., ORL, ORL Labs, LLC, Scottsdale, Arizona, USA UPC# 850006245512",
-      "reason_for_recall": "Cross-contamination: The firm was notified by the FDA of sampling results which found the presence of progesterone, estradiol, or dehydroepiandrosterone (DHEA)",
+      "recall_number": "D-0199-2027",
+      "recalling_firm": "NxStage Medical",
+      "product_description": "DELFLEX Peritoneal Dialysis Solution with 2.5% Dextrose, Low Magnesium/ Low Calcium and Attached stay\"safe Exchange Set, 2,500 mL Single dose bag, Sterile and Non-Pyrogenic, Rx only, CAT. NO. 054-25322. Fresenius Medical Care, Renal Therapies Group, LLC, Lawrence, MA 01843. NDC 46163-209-94",
+      "reason_for_recall": "Lack of Assurance of Sterility: complaints have been received related to potential leaks from small perforations in the print area on the primary bag in the affected lots.",
       "classification": "Class II",
-      "report_date": "20261118"
+      "report_date": "20261216"
     },
     {
-      "recall_number": "D-0177-2027",
-      "recalling_firm": "ORL Labs LLC",
-      "product_description": "ORL Organic Oral Care Fresh Mint natural toothpaste, 4 oz., ORL, Manufactured in USA, ORL Labs, LLC, Scottsdale, Arizona, USA, UPC 850006245499",
-      "reason_for_recall": "Cross-contamination: The firm was notified by the FDA of sampling results which found the presence of progesterone, estradiol, or dehydroepiandrosterone (DHEA)",
+      "recall_number": "D-0217-2027",
+      "recalling_firm": "EPM Packaging, Inc.",
+      "product_description": "Cefadroxil, 500 mg capsules, 20 count, Rx only, Manufactured By: Lupin Limited Manideep, India; Relabeled by: Proficient Rx LP, Thousand Oaks, CA, 91320. NDC 63187-883-20.",
+      "reason_for_recall": "CGMP Deviations",
       "classification": "Class II",
-      "report_date": "20261118"
+      "report_date": "20261216"
     },
     {
-      "recall_number": "D-0180-2027",
-      "recalling_firm": "ORL Labs LLC",
-      "product_description": "ORL Organic Oral Care Fresh mint mouthwash, 16.9 oz., ORL, Manufactured in USA, ORL Labs, LLC, Scottsdale, Arizona, USA, UPC# #850006245451",
-      "reason_for_recall": "Cross-contamination: The firm was notified by the FDA of sampling results which found the presence of progesterone, estradiol, or dehydroepiandrosterone (DHEA)",
+      "recall_number": "D-0222-2027",
+      "recalling_firm": "EPM Packaging, Inc.",
+      "product_description": "Cephalexin 500mg, capsules, 28-count bottle, Rx only, Manufactured by: Aurobindo Pharma Limited, Hyderabad, 500 032, India, Distributed By: Redpharm Drug Eden Prairie, MN 55344, NDC: 67296-0246-5",
+      "reason_for_recall": "CGMP Deviations",
       "classification": "Class II",
-      "report_date": "20261118"
+      "report_date": "20261216"
     },
     {
-      "recall_number": "D-0178-2027",
-      "recalling_firm": "ORL Labs LLC",
-      "product_description": "ORL Organic Oral Care Bubblegum Kids Mouthwash, 16.9 oz.,  ORL, ORL Labs, LLC, Scottsdale, Arizona, USA, UPC# #850006245475",
-      "reason_for_recall": "Cross-contamination: The firm was notified by the FDA of sampling results which found the presence of progesterone, estradiol, or dehydroepiandrosterone (DHEA)",
+      "recall_number": "D-0220-2027",
+      "recalling_firm": "EPM Packaging, Inc.",
+      "product_description": "Cephalexin 500mg, capsules, packaged in a) 12-count bottle (NDC 71335-2976-1); b) 14-count bottle (NDC 71335-2685-01); c) 20-count bottle (NDC 63629-5740-1); d) 21-count bottle (NDC 71335-2704-01); and e) 30-count bottle (NDC 63629-5742-01), Rx only,  Mfg by: Aurobindo Pharma LTD, Hyderabad-500 032 India, Distributed by: Bryant Ranch, Burbank CA, 91504",
+      "reason_for_recall": "CGMP Deviations",
       "classification": "Class II",
-      "report_date": "20261118"
+      "report_date": "20261216"
     },
     {
-      "recall_number": "D-0189-2027",
-      "recalling_firm": "IBeautiStore.com",
-      "product_description": "UMARY Acido Hialuronico, also known as: \"New Hyaluronic Acid 850mg Sealed 30 Caps\", Suplemento Alimenticio, Contenido Neto: 30 capletas de 850 mg.",
-      "reason_for_recall": "Marketed without approved NDA/ANDA- FDA laboratory analysis found product to be tainted with undeclared ingredients: Dexamethasone, Diclofenac and Omeprazole.",
-      "classification": "Class I",
-      "report_date": "20261118"
+      "recall_number": "D-0198-2027",
+      "recalling_firm": "NxStage Medical",
+      "product_description": "DELFLEX Peritoneal Dialysis Solution with 2.5% Dextrose, Low Magnesium/Low Calcium and Attached stay safe Exchange Set, 2,000 mL Single dose bag, Sterile and Non-Pyrogenic, Rx only, CAT. No. 054-20222.  Fresenius Medical Care, Renal Therapies Group, LLC, Lawrence, MA 01843. NDC: 46163-209-92",
+      "reason_for_recall": "Lack of Assurance of Sterility: complaints have been received related to potential leaks from small perforations in the print area on the primary bag in the affected lots.",
+      "classification": "Class II",
+      "report_date": "20261216"
+    },
+    {
+      "recall_number": "D-0211-2027",
+      "recalling_firm": "EPM Packaging, Inc.",
+      "product_description": "Cephalexin 500 mg, capsules packaged in a) 14 count bottle (NDC 71205-672-14); b) 15 count bottle (NDC 71205-672-15); c) 20 count bottle (NDC 71205-672-20); d) 28 count bottle (NDC 71205-672-28); e) 30 count bottle (NDC 71205-672-30); f) 40 count bottle (NDC 71205-672-40); Rx only, Manufactured By: Lupin Limited Mandideep 482 046 India; Packaged by: EPM Packaging Lexington, NE 68850; Relabeled by Proficient Rx LP, Thousand Oaks, CA 91320",
+      "reason_for_recall": "CGMP Deviations",
+      "classification": "Class II",
+      "report_date": "20261216"
+    },
+    {
+      "recall_number": "D-0219-2027",
+      "recalling_firm": "EPM Packaging, Inc.",
+      "product_description": "Cefuroxime Axetil 500 mg, 14 tablets, Rx only, Mfg: Rising Health LLC, Saddlebrook, NJ, 07663, Distributed by: Redpharm Drug, Eden Prairie, MN 55344, NDC 67296-2079-1",
+      "reason_for_recall": "CGMP Deviations",
+      "classification": "Class II",
+      "report_date": "20261216"
+    },
+    {
+      "recall_number": "D-0215-2027",
+      "recalling_firm": "EPM Packaging, Inc.",
+      "product_description": "Cefdinir, 300 mg capsules, packaged in a) 14 count bottle (NDC 67296-1448-7); b) 20 count bottle (NDC 67296-1448-2), Rx only, Manufactured by: Alkem Laboratories Ltd, India; Distributed by: Redpharm Drug, Eden Prairie, MN 55344.",
+      "reason_for_recall": "CGMP Deviations",
+      "classification": "Class II",
+      "report_date": "20261216"
+    },
+    {
+      "recall_number": "D-0212-2027",
+      "recalling_firm": "EPM Packaging, Inc.",
+      "product_description": "Cephalexin 500 mg, capsules, packaged in a) 10-count bottle (NDC 67296-0976-1); b) 14-count bottle (NDC 67296-0976-5); c) 20-count bottle (NDC 67296-0976-2); d) 28-count bottle (NDC 67296-0976-6); e) 30-count bottle (NDC 67296-0976-3); and f) 40-count bottle (NDC 67296-0976-4). Rx only, Manufactured By: Alkem Laboratories LTD, India; Distributed by: Redpharm Drug, Eden Prairie, MN 55344.",
+      "reason_for_recall": "CGMP Deviations",
+      "classification": "Class II",
+      "report_date": "20261216"
+    },
+    {
+      "recall_number": "D-0206-2027",
+      "recalling_firm": "EPM Packaging, Inc.",
+      "product_description": "Cephalexin 500mg, capsules, packaged in a) 14-count bottle (NDC 63629-7743-01); b) 20-count bottle (NDC 63629-7742-01); c) 21-count bottle (NDC 63629-7629-01); d) 28-count bottle (NDC 63629-7740-01); e) 30-count bottle (NDC 63629-7618-01); and f) 40-count bottle (NDC 63629-7605-01); Rx only, Manufactured by Alkem Laboratories LTD, India; Distributed by: Bryant Ranch, Burbank CA 91504.",
+      "reason_for_recall": "CGMP Deviations",
+      "classification": "Class II",
+      "report_date": "20261216"
+    },
+    {
+      "recall_number": "D-0210-2027",
+      "recalling_firm": "EPM Packaging, Inc.",
+      "product_description": "Cephalexin 500 mg, capsules packaged in a) 14 count bottle (NDC 53002-2182-2); b) 20 count bottle (NDC 53002-2182-3); c) 21 count bottle (NDC 53002-2182-4); d) 28 count bottle (NDC 53002-2182-5); e) 30 count (NDC 53002-2182-6); f) 40 count (NDC 53002-2182-9); Manufactured By: Alkem Laboratories LTD Mumbai India 400 013; Manufactured for: Ascend Laboratories LLC, Parsippany, NJ, 07054, Distributed By: Pharmedix, Union City, CA 94587.",
+      "reason_for_recall": "CGMP Deviations",
+      "classification": "Class II",
+      "report_date": "20261216"
+    },
+    {
+      "recall_number": "D-0209-2027",
+      "recalling_firm": "EPM Packaging, Inc.",
+      "product_description": "Cephalexin 500 mg capsules packaged in a)10 count bottle (NDC 82868-057-10); b) 20 count bottle (NDC 82868-057-20); c) 21 count bottle (NDC 82868-057-21); d) 28 count bottles (NDC 82868-057-28); and e) 30 count bottle (NDC 82868-057-30); Repackaged from: Aurobindo Pharma USA; Distributed By: Northwind Pharmaceuticals, Indianapolis, IN 46203.",
+      "reason_for_recall": "CGMP Deviations",
+      "classification": "Class II",
+      "report_date": "20261216"
     }
   ]
 }
