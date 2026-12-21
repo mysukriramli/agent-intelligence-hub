@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "domain": "infra",
+    "generated_at": "2026-12-21T03:24:47.313521+00:00",
+    "total_items": 4,
+    "schema_version": "1.0.0"
+  },
+  "providers": [
+    {
+      "provider": "OpenAI",
+      "overall_status": "All Systems Operational",
+      "active_incidents": []
+    },
+    {
+      "provider": "Anthropic",
+      "overall_status": "Partially Degraded Service",
+      "active_incidents": [
+        {
+          "name": "Some users unable to sign in with Apple on the Claude iOS app",
+          "status": "investigating",
+          "impact": "minor"
+        }
+      ]
+    },
+    {
+      "provider": "GitHub",
+      "overall_status": "All Systems Operational",
+      "active_incidents": []
+    },
+    {
+      "provider": "Cloudflare",
+      "overall_status": "Partially Degraded Service",
+      "active_incidents": [
+        {
+          "name": "Incorrect geo location for some Cloudflare WARP users",
+          "status": "investigating",
+          "impact": "minor"
+        },
+        {
+          "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
+          "status": "identified",
+          "impact": "minor"
+        }
+      ]
+    }
+  ]
+}
