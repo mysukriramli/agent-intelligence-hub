@@ -1,7 +1,7 @@
 {
   "metadata": {
     "domain": "infra",
-    "generated_at": "2026-12-27T21:44:58.534065+00:00",
+    "generated_at": "2026-12-28T04:05:39.068568+00:00",
     "total_items": 4,
     "schema_version": "1.0.0"
   },
@@ -25,11 +25,6 @@
       "provider": "Cloudflare",
       "overall_status": "Partially Degraded Service",
       "active_incidents": [
-        {
-          "name": "Dashboard unavailable for some users",
-          "status": "monitoring",
-          "impact": "none"
-        },
         {
           "name": "Incorrect geo location for some Cloudflare WARP users",
           "status": "investigating",

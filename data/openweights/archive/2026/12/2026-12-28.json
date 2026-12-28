@@ -1,0 +1,185 @@
+{
+  "metadata": {
+    "domain": "openweights",
+    "generated_at": "2026-12-28T04:05:39.636856+00:00",
+    "total_items": 25,
+    "schema_version": "1.0.0"
+  },
+  "models": [
+    {
+      "model_id": "rootonchair/zerotts-vi",
+      "last_modified": "2026-12-28T04:05:34.000Z",
+      "likes": 0,
+      "downloads": 199,
+      "pipeline_tag": "text-to-speech"
+    },
+    {
+      "model_id": "rootonchair/cohere-transcribe-2.0-nano",
+      "last_modified": "2026-12-28T04:05:32.000Z",
+      "likes": 0,
+      "downloads": 617,
+      "pipeline_tag": "automatic-speech-recognition"
+    },
+    {
+      "model_id": "AyaHassan/fastmri-ckpts",
+      "last_modified": "2026-12-28T04:05:21.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "wckwan/Alfworld-Olmo3-7B-bstale-ngu-s0-mb1024-ch028-t1stage",
+      "last_modified": "2026-12-28T04:05:20.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "HirCoir/piper-checkpoint-es-mx-sol",
+      "last_modified": "2026-12-28T04:05:10.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "text-to-audio"
+    },
+    {
+      "model_id": "appmana/Qwen-Image-INT8-ConvRot",
+      "last_modified": "2026-12-28T04:05:10.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "text-to-image"
+    },
+    {
+      "model_id": "grqs/aclc",
+      "last_modified": "2026-12-28T04:05:08.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "ahmedxg/gvr-model",
+      "last_modified": "2026-12-28T04:05:05.000Z",
+      "likes": 0,
+      "downloads": 2184,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "hyu-nlp-eva-team-56/20261227_static-grpo_lr2e-6-warmup10_rubrichub-science5000-irt-jsonfix_qwen3-4b_s42_0to400",
+      "last_modified": "2026-12-28T04:05:02.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "muni501/qwen4-blender-craft-r1-baked",
+      "last_modified": "2026-12-28T04:05:00.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "hyu-nlp-eva-team-55/20261227_static-grpo_lr2e-6-warmup10_rubrichub-medical5000-irt_qwen3-4b_s42_0to400",
+      "last_modified": "2026-12-28T04:05:00.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "dacntt-kltn/stylegan2-rsna-ich",
+      "last_modified": "2026-12-28T04:04:50.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "Hoedhud/GNNM_bumblecore_300m",
+      "last_modified": "2026-12-28T04:04:48.000Z",
+      "likes": 3,
+      "downloads": 7555,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "mundasuto/Qwen3-ASR-0.6B-SG-Finance-LoRA-merged",
+      "last_modified": "2026-12-28T04:04:42.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "automatic-speech-recognition"
+    },
+    {
+      "model_id": "mundasuto/Qwen3-ASR-0.6B-SG-Finance-LoRA",
+      "last_modified": "2026-12-28T04:04:34.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "automatic-speech-recognition"
+    },
+    {
+      "model_id": "suwannews/CODA",
+      "last_modified": "2026-12-28T04:04:33.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "dhgottesman/LMEnt-1B-6E",
+      "last_modified": "2026-12-28T04:04:20.000Z",
+      "likes": 1,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "huanbo1/pipette-models",
+      "last_modified": "2026-12-28T04:04:18.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "Suarify/kuih-tts-yvonneta-singlish-1mb-fast-0.1",
+      "last_modified": "2026-12-28T04:04:17.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "reneeice/ue9ytr9c2b",
+      "last_modified": "2026-12-28T04:04:16.000Z",
+      "likes": 0,
+      "downloads": 765,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "Xylolabs/LFM3-1.7B-Mobilint-ARIES",
+      "last_modified": "2026-12-28T04:04:13.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "richrast/AML-verl_agent_webshop_qwen25_15b-continuousTS_temp0_consecutive_eval1_v2-7418fd0150da",
+      "last_modified": "2026-12-28T04:04:13.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "Suarify/kuih-tts-yvonneta-singlish-1mb-v0.1",
+      "last_modified": "2026-12-28T04:04:11.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "Hammington/omega-step2-gh083-20261221-1406z",
+      "last_modified": "2026-12-28T04:03:55.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "k0ta0uchi/Drama-3-Japanese-v2-GGUF",
+      "last_modified": "2026-12-28T04:03:44.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    }
+  ]
+}
