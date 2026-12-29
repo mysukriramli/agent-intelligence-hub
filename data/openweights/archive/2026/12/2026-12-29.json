@@ -1,185 +1,185 @@
 {
   "metadata": {
     "domain": "openweights",
-    "generated_at": "2026-12-29T14:19:41.728641+00:00",
+    "generated_at": "2026-12-29T22:57:51.860818+00:00",
     "total_items": 25,
     "schema_version": "1.0.0"
   },
   "models": [
     {
-      "model_id": "crumbs-playground/moth-4tk-test",
-      "last_modified": "2026-12-29T14:19:40.000Z",
-      "likes": 0,
-      "downloads": 12,
-      "pipeline_tag": "text-generation"
-    },
-    {
-      "model_id": "nirmoh/panelglide",
-      "last_modified": "2026-12-29T14:19:39.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "object-detection"
-    },
-    {
-      "model_id": "mmalicki/mc-five-minute-regularization",
-      "last_modified": "2026-12-29T14:19:38.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "text-to-speech"
-    },
-    {
-      "model_id": "Luc100/my_merged_models",
-      "last_modified": "2026-12-29T14:19:36.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "mradermacher/M7Yamshadowexperiment28_YamShadow-GGUF",
-      "last_modified": "2026-12-29T14:19:33.000Z",
-      "likes": 0,
-      "downloads": 831,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "simocorbo/botox-vicunauc-openai-distillseq-t050-regression",
-      "last_modified": "2026-12-29T14:19:33.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "text-classification"
-    },
-    {
-      "model_id": "simocorbo/botox-mistral-openai-distillseq-t050-regression",
-      "last_modified": "2026-12-29T14:19:33.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "text-classification"
-    },
-    {
-      "model_id": "simocorbo/botox-llama3-openai-distillseq-t050-regression",
-      "last_modified": "2026-12-29T14:19:33.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "text-classification"
-    },
-    {
-      "model_id": "simocorbo/botox-deepseek-openai-distillseq-t050-regression",
-      "last_modified": "2026-12-29T14:19:33.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "text-classification"
-    },
-    {
-      "model_id": "thangldw/wav2vec2-large-chinese-pinyin-tone-phoneme-ctc",
-      "last_modified": "2026-12-29T14:19:33.000Z",
+      "model_id": "smart-force/xandra-training-state",
+      "last_modified": "2026-12-29T22:57:48.000Z",
       "likes": 1,
-      "downloads": 34,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "OutrCore/outrcore-marketplace-sealed-packages",
+      "last_modified": "2026-12-29T22:57:47.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "IHaBiS/MAGI-2-FITQ",
+      "last_modified": "2026-12-29T22:57:47.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "text-to-video"
+    },
+    {
+      "model_id": "cqwerity/chepr-multilang",
+      "last_modified": "2026-12-29T22:57:45.000Z",
+      "likes": 0,
+      "downloads": 0,
       "pipeline_tag": "automatic-speech-recognition"
     },
     {
-      "model_id": "simocorbo/botox-vicuna-openai-distillseq-t025-regression",
-      "last_modified": "2026-12-29T14:19:31.000Z",
-      "likes": 0,
+      "model_id": "atrafate/romy-engine-v2-data",
+      "last_modified": "2026-12-29T22:57:44.000Z",
+      "likes": 10,
       "downloads": 0,
-      "pipeline_tag": "text-classification"
+      "pipeline_tag": "unknown"
     },
     {
-      "model_id": "simocorbo/botox-vicunauc-openai-distillseq-t025-regression",
-      "last_modified": "2026-12-29T14:19:31.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "text-classification"
-    },
-    {
-      "model_id": "simocorbo/botox-mistral-openai-distillseq-t025-regression",
-      "last_modified": "2026-12-29T14:19:31.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "text-classification"
-    },
-    {
-      "model_id": "simocorbo/botox-llama3-openai-distillseq-t025-regression",
-      "last_modified": "2026-12-29T14:19:31.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "text-classification"
-    },
-    {
-      "model_id": "simocorbo/botox-deepseek-openai-distillseq-t025-regression",
-      "last_modified": "2026-12-29T14:19:31.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "text-classification"
-    },
-    {
-      "model_id": "simocorbo/botox-vicuna-openai-distillseq-t050-regression",
-      "last_modified": "2026-12-29T14:19:31.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "text-classification"
-    },
-    {
-      "model_id": "amrabbs/lmd-ecl-thesis",
-      "last_modified": "2026-12-29T14:19:31.000Z",
+      "model_id": "Yyadrael-4444/Broken-Rei-Writer-24B",
+      "last_modified": "2026-12-29T22:57:41.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "unknown"
     },
     {
-      "model_id": "simocorbo/botox-deepseek-openai-random-regression",
-      "last_modified": "2026-12-29T14:19:30.000Z",
+      "model_id": "Tinigon/mc3d-speaker-models",
+      "last_modified": "2026-12-29T22:57:40.000Z",
       "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "text-classification"
+      "downloads": 14,
+      "pipeline_tag": "unknown"
     },
     {
-      "model_id": "simocorbo/botox-vicuna-openai-distillseq-regression",
-      "last_modified": "2026-12-29T14:19:30.000Z",
+      "model_id": "LGTEAMai/Nano-1.4-Fast-1229-GGUF",
+      "last_modified": "2026-12-29T22:57:37.000Z",
       "likes": 0,
       "downloads": 0,
-      "pipeline_tag": "text-classification"
+      "pipeline_tag": "unknown"
     },
     {
-      "model_id": "simocorbo/botox-vicunauc-openai-distillseq-regression",
-      "last_modified": "2026-12-29T14:19:30.000Z",
-      "likes": 0,
+      "model_id": "atrafate/romy-vocoder-run3",
+      "last_modified": "2026-12-29T22:57:33.000Z",
+      "likes": 16,
       "downloads": 0,
-      "pipeline_tag": "text-classification"
+      "pipeline_tag": "unknown"
     },
     {
-      "model_id": "simocorbo/botox-mistral-openai-distillseq-regression",
-      "last_modified": "2026-12-29T14:19:30.000Z",
-      "likes": 0,
+      "model_id": "parksy1202/Qwen3.5-4B-distill-SearchQA",
+      "last_modified": "2026-12-29T22:57:29.000Z",
+      "likes": 1,
       "downloads": 0,
-      "pipeline_tag": "text-classification"
+      "pipeline_tag": "unknown"
     },
     {
-      "model_id": "simocorbo/botox-llama3-openai-distillseq-regression",
-      "last_modified": "2026-12-29T14:19:30.000Z",
+      "model_id": "Frankral/pokeBot",
+      "last_modified": "2026-12-29T22:57:22.000Z",
       "likes": 0,
       "downloads": 0,
-      "pipeline_tag": "text-classification"
+      "pipeline_tag": "unknown"
     },
     {
-      "model_id": "simocorbo/botox-deepseek-openai-distillseq-regression",
-      "last_modified": "2026-12-29T14:19:30.000Z",
+      "model_id": "Rabbicorn/Cymatic",
+      "last_modified": "2026-12-29T22:57:18.000Z",
       "likes": 0,
       "downloads": 0,
-      "pipeline_tag": "text-classification"
+      "pipeline_tag": "unknown"
     },
     {
-      "model_id": "simocorbo/botox-llama3-openai-roberta-regression",
-      "last_modified": "2026-12-29T14:19:28.000Z",
+      "model_id": "jssaluja/sravaani-sggs-ncer-train-253718-epochs-25-test-2246-heads-base-first-char65",
+      "last_modified": "2026-12-29T22:57:16.000Z",
       "likes": 0,
       "downloads": 0,
-      "pipeline_tag": "text-classification"
+      "pipeline_tag": "unknown"
     },
     {
-      "model_id": "simocorbo/botox-deepseek-openai-roberta-regression",
-      "last_modified": "2026-12-29T14:19:28.000Z",
+      "model_id": "MoMarzouk/FaseehLM-600M-V0.2",
+      "last_modified": "2026-12-29T22:57:15.000Z",
       "likes": 0,
       "downloads": 0,
-      "pipeline_tag": "text-classification"
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "rezabyt/inkling-mor-artifacts",
+      "last_modified": "2026-12-29T22:57:14.000Z",
+      "likes": 1,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "resiondy/moe-1.4b-v2-state",
+      "last_modified": "2026-12-29T22:57:12.000Z",
+      "likes": 19,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "vivek008g/cooldown-rl-phase1-ckpts",
+      "last_modified": "2026-12-29T22:57:11.000Z",
+      "likes": 13,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "Henrybarton/aegis-resume",
+      "last_modified": "2026-12-29T22:57:04.000Z",
+      "likes": 17,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "teamsleeping/EMS-350M",
+      "last_modified": "2026-12-29T22:57:03.000Z",
+      "likes": 1,
+      "downloads": 0,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "taha-fadebot/fadebot-code",
+      "last_modified": "2026-12-29T22:57:01.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "KrynexAI/KrynexAI-1.2-25M-Mobile-TFLite",
+      "last_modified": "2026-12-29T22:57:00.000Z",
+      "likes": 0,
+      "downloads": 45,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "strayaway/mdeberta-v3-base-squad2-onnx-int8-320mb",
+      "last_modified": "2026-12-29T22:56:48.000Z",
+      "likes": 1,
+      "downloads": 0,
+      "pipeline_tag": "question-answering"
+    },
+    {
+      "model_id": "cmod/HiveOS",
+      "last_modified": "2026-12-29T22:56:45.000Z",
+      "likes": 0,
+      "downloads": 20185,
+      "pipeline_tag": "image-text-to-text"
+    },
+    {
+      "model_id": "ood-lab/continual-learning-checkpoints-2",
+      "last_modified": "2026-12-29T22:56:43.000Z",
+      "likes": 11,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "Octavian123/civit4",
+      "last_modified": "2026-12-29T22:56:43.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
     }
   ]
 }
