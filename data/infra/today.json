@@ -1,7 +1,7 @@
 {
   "metadata": {
     "domain": "infra",
-    "generated_at": "2026-12-30T04:24:41.194598+00:00",
+    "generated_at": "2026-12-30T13:28:47.852149+00:00",
     "total_items": 4,
     "schema_version": "1.0.0"
   },
@@ -18,13 +18,24 @@
     },
     {
       "provider": "GitHub",
-      "overall_status": "All Systems Operational",
-      "active_incidents": []
+      "overall_status": "Partially Degraded Service",
+      "active_incidents": [
+        {
+          "name": "Delays in Actions runner group updates",
+          "status": "investigating",
+          "impact": "minor"
+        }
+      ]
     },
     {
       "provider": "Cloudflare",
       "overall_status": "Partially Degraded Service",
       "active_incidents": [
+        {
+          "name": "Network Interconnect issues in Phoenix",
+          "status": "monitoring",
+          "impact": "minor"
+        },
         {
           "name": "Incorrect geo location for some Cloudflare WARP users",
           "status": "investigating",
