@@ -1,0 +1,185 @@
+{
+  "metadata": {
+    "domain": "openweights",
+    "generated_at": "2026-12-31T04:35:08.854300+00:00",
+    "total_items": 25,
+    "schema_version": "1.0.0"
+  },
+  "models": [
+    {
+      "model_id": "augtok/bpe-rollout-checkpoint-archive",
+      "last_modified": "2026-12-31T04:35:06.000Z",
+      "likes": 1,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "sayolangkakalampag69/AlphaMusicBot",
+      "last_modified": "2026-12-31T04:34:56.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "reneeice/kc1p410gdanl",
+      "last_modified": "2026-12-31T04:34:49.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "Arko007/Zenyx-V3-Base",
+      "last_modified": "2026-12-31T04:34:48.000Z",
+      "likes": 21,
+      "downloads": 0,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "privetleukf/Imperator-WOSB-678B",
+      "last_modified": "2026-12-31T04:34:48.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "atrafate/romy-vocoder-run3",
+      "last_modified": "2026-12-31T04:34:46.000Z",
+      "likes": 17,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "Nofing/t5full-lr5e-5-pairs-ctb-protocol",
+      "last_modified": "2026-12-31T04:34:38.000Z",
+      "likes": 1,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "ood-lab/cl-relay-dtn-ex34",
+      "last_modified": "2026-12-31T04:34:37.000Z",
+      "likes": 20,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "KuddusAli00131/my-files",
+      "last_modified": "2026-12-31T04:34:37.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "kiritts/kiri-asr-small",
+      "last_modified": "2026-12-31T04:34:32.000Z",
+      "likes": 4,
+      "downloads": 370,
+      "pipeline_tag": "automatic-speech-recognition"
+    },
+    {
+      "model_id": "asoba/nehanda-decision-v2",
+      "last_modified": "2026-12-31T04:34:20.000Z",
+      "likes": 1,
+      "downloads": 0,
+      "pipeline_tag": "text-classification"
+    },
+    {
+      "model_id": "HLDKNotFound/smart-med-final-vqa-v4-slake-adapter",
+      "last_modified": "2026-12-31T04:34:20.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "reneeice/x8fu4mlrwqjo",
+      "last_modified": "2026-12-31T04:34:20.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "thethanksforthegod/ming-uk-full-l40s",
+      "last_modified": "2026-12-31T04:34:10.000Z",
+      "likes": 1,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "abbuibuibui/AnnaYanami-Lora",
+      "last_modified": "2026-12-31T04:34:09.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "Saurhb353/pi-H3",
+      "last_modified": "2026-12-31T04:34:09.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "image-text-to-video"
+    },
+    {
+      "model_id": "Luminous-Labs/Veiora",
+      "last_modified": "2026-12-31T04:33:56.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "RyanYr/hop2-offrs_web_r2v-weights",
+      "last_modified": "2026-12-31T04:33:55.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "Saurhb353/Qwen-Image",
+      "last_modified": "2026-12-31T04:33:55.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "text-to-image"
+    },
+    {
+      "model_id": "KRxEspork-JiWu/JiWu-Mini-KRxEspork-0.5b",
+      "last_modified": "2026-12-31T04:33:47.000Z",
+      "likes": 14,
+      "downloads": 60,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "lyz-on-fire-v2/acft-whisper-medium",
+      "last_modified": "2026-12-31T04:33:40.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "Saurhb353/Z-Image-Turbo",
+      "last_modified": "2026-12-31T04:33:39.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "text-to-image"
+    },
+    {
+      "model_id": "llmmonkey/catch-v3-adapters",
+      "last_modified": "2026-12-31T04:33:31.000Z",
+      "likes": 1,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "lgputs/RIAYN",
+      "last_modified": "2026-12-31T04:33:29.000Z",
+      "likes": 1,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "atrafate/romy-engine-v2-data",
+      "last_modified": "2026-12-31T04:33:27.000Z",
+      "likes": 11,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    }
+  ]
+}

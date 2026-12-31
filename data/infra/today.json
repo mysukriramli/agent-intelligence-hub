@@ -1,7 +1,7 @@
 {
   "metadata": {
     "domain": "infra",
-    "generated_at": "2026-12-30T23:08:51.557572+00:00",
+    "generated_at": "2026-12-31T04:35:08.423694+00:00",
     "total_items": 4,
     "schema_version": "1.0.0"
   },
@@ -18,14 +18,8 @@
     },
     {
       "provider": "GitHub",
-      "overall_status": "Partially Degraded Service",
-      "active_incidents": [
-        {
-          "name": "Run start delays for Actions runners",
-          "status": "investigating",
-          "impact": "minor"
-        }
-      ]
+      "overall_status": "All Systems Operational",
+      "active_incidents": []
     },
     {
       "provider": "Cloudflare",
