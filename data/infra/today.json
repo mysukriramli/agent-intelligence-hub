@@ -1,7 +1,7 @@
 {
   "metadata": {
     "domain": "infra",
-    "generated_at": "2026-12-31T22:59:48.756365+00:00",
+    "generated_at": "2027-01-01T04:50:32.783147+00:00",
     "total_items": 4,
     "schema_version": "1.0.0"
   },
@@ -13,14 +13,8 @@
     },
     {
       "provider": "Anthropic",
-      "overall_status": "Partially Degraded Service",
-      "active_incidents": [
-        {
-          "name": "Some purchases in the Claude iOS app failed or were delayed",
-          "status": "monitoring",
-          "impact": "minor"
-        }
-      ]
+      "overall_status": "All Systems Operational",
+      "active_incidents": []
     },
     {
       "provider": "GitHub",

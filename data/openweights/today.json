@@ -1,185 +1,185 @@
 {
   "metadata": {
     "domain": "openweights",
-    "generated_at": "2026-12-31T22:59:49.348192+00:00",
+    "generated_at": "2027-01-01T04:50:33.278429+00:00",
     "total_items": 25,
     "schema_version": "1.0.0"
   },
   "models": [
     {
-      "model_id": "ciprianv/nemochonk-flash-422b-a24b-flare-gb10-tp4",
-      "last_modified": "2026-12-31T22:59:48.000Z",
+      "model_id": "Prometheus-xy/linen-tide-c321",
+      "last_modified": "2027-01-01T04:50:29.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "Prometheus-xy/sage-grove-1748",
+      "last_modified": "2027-01-01T04:50:27.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "ktquant/gemma4-31b-ktq",
+      "last_modified": "2027-01-01T04:50:23.000Z",
       "likes": 1,
+      "downloads": 1339,
+      "pipeline_tag": "image-text-to-text"
+    },
+    {
+      "model_id": "ktquant/gemma4-12b-ktq",
+      "last_modified": "2027-01-01T04:50:23.000Z",
+      "likes": 1,
+      "downloads": 485,
+      "pipeline_tag": "image-text-to-text"
+    },
+    {
+      "model_id": "CHachong33/transport-v2f-v2f_smoke_v2f_pos_dfc2e66aeb1",
+      "last_modified": "2027-01-01T04:50:16.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "williamblakedev/misread-number-detector",
+      "last_modified": "2027-01-01T04:50:13.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "IteraCompute/Sage-NCP-Preview-9B-Agent-MXFP4",
+      "last_modified": "2027-01-01T04:50:13.000Z",
+      "likes": 0,
       "downloads": 0,
       "pipeline_tag": "text-generation"
     },
     {
-      "model_id": "Vecburn/VecitAI-Mini-4B-GGUF",
-      "last_modified": "2026-12-31T22:59:48.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "dvrb-AI/a2c-PandaPickAndPlace-v3",
-      "last_modified": "2026-12-31T22:59:33.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "reinforcement-learning"
-    },
-    {
-      "model_id": "florian862-art/Qwen4-35B-A3B-STQ-Basalt",
-      "last_modified": "2026-12-31T22:59:30.000Z",
-      "likes": 133,
-      "downloads": 1520489,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "model_id": "elysey/DeepSeek-V4.1-Flash-1214-Abliterated-FP8",
-      "last_modified": "2026-12-31T22:59:25.000Z",
-      "likes": 1,
-      "downloads": 0,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "model_id": "Bohany/pi05-isaac-packing-research",
-      "last_modified": "2026-12-31T22:59:08.000Z",
-      "likes": 1,
-      "downloads": 0,
-      "pipeline_tag": "robotics"
-    },
-    {
-      "model_id": "atrafate/romy-engine-v2-data",
-      "last_modified": "2026-12-31T22:59:07.000Z",
-      "likes": 11,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "naegae/KSRRangMusic-ACE-Step-LiteRT",
-      "last_modified": "2026-12-31T22:58:46.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
       "model_id": "CrowdGPT/Crowd-v1.7",
-      "last_modified": "2026-12-31T22:58:42.000Z",
+      "last_modified": "2027-01-01T04:50:10.000Z",
       "likes": 15,
       "downloads": 25869,
       "pipeline_tag": "text-generation"
     },
     {
-      "model_id": "richrast/AML-verl_agent_webshop_qwen3_17b-gaussianUCB_global_forced_k025_empirical_floor005_-e87a0d5038d7",
-      "last_modified": "2026-12-31T22:58:35.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "hhhhuyslc/TED-Bench-baselines-finetuned",
-      "last_modified": "2026-12-31T22:58:28.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "sangyon/oss",
-      "last_modified": "2026-12-31T22:58:19.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "reinforcement-learning"
-    },
-    {
-      "model_id": "Crow118431148/Jinx",
-      "last_modified": "2026-12-31T22:58:17.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "3MPER0RR/Muse-Glimmer-1.5-30B-BF16-GGUF-Q8_0-3MPER0RR-Abliterated-Kimi-K3",
-      "last_modified": "2026-12-31T22:58:16.000Z",
-      "likes": 1,
-      "downloads": 0,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "model_id": "icarus112/kaufman-runs",
-      "last_modified": "2026-12-31T22:58:02.000Z",
-      "likes": 16,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "pepebe/KraftsCoder-26B-A4B-v0.3-oQ4e-mtp",
-      "last_modified": "2026-12-31T22:57:59.000Z",
+      "model_id": "IteraCompute/Sage-NCP-Preview-9B-Agent-NVFP4",
+      "last_modified": "2027-01-01T04:50:10.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "text-generation"
     },
     {
-      "model_id": "arianraje/kafka-archconv-400m-loop-300b-cd5b",
-      "last_modified": "2026-12-31T22:57:58.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "SummerML/Muse-Glimmer-1.5-30B-Binary-1bit-Safetensors",
-      "last_modified": "2026-12-31T22:57:49.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "richrast/AML-empire4-verl_agent_webshop_qwen3_8b-episode-6632f05dbe55",
-      "last_modified": "2026-12-31T22:57:28.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "kokonachand92/kanon-train",
-      "last_modified": "2026-12-31T22:57:12.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "WorldEdit0/spatiallogic-qwen3.5-9b-cot",
-      "last_modified": "2026-12-31T22:57:08.000Z",
+      "model_id": "Gearwa/localai-downloads",
+      "last_modified": "2027-01-01T04:50:09.000Z",
       "likes": 1,
-      "downloads": 232,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "mur3ai/DeepSeek-V4.1-Flash-1214-E8-CUDA",
+      "last_modified": "2027-01-01T04:50:09.000Z",
+      "likes": 1,
+      "downloads": 0,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "Yurup/kaeru-models-v2",
+      "last_modified": "2027-01-01T04:50:08.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "IteraCompute/Molmo3-4B-MXFP4",
+      "last_modified": "2027-01-01T04:50:08.000Z",
+      "likes": 0,
+      "downloads": 0,
       "pipeline_tag": "image-text-to-text"
     },
     {
-      "model_id": "jayshil06/CodeSeed-1.3",
-      "last_modified": "2026-12-31T22:57:05.000Z",
+      "model_id": "IteraCompute/Molmo3-4B-NVFP4",
+      "last_modified": "2027-01-01T04:50:05.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "image-text-to-text"
+    },
+    {
+      "model_id": "neoneo2345/gemma4-e2b-robot-omni-v6-mlx4bit",
+      "last_modified": "2027-01-01T04:50:04.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "IteraCompute/DeepSeek-OCR-2-MXFP4",
+      "last_modified": "2027-01-01T04:50:02.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "image-text-to-text"
+    },
+    {
+      "model_id": "IteraCompute/DeepSeek-OCR-2-NVFP4",
+      "last_modified": "2027-01-01T04:50:00.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "image-text-to-text"
+    },
+    {
+      "model_id": "IteraCompute/MiniCPM-OCR-1.0-MXFP4",
+      "last_modified": "2027-01-01T04:49:57.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "image-text-to-text"
+    },
+    {
+      "model_id": "IteraCompute/MiniCPM-OCR-1.0-NVFP4",
+      "last_modified": "2027-01-01T04:49:55.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "image-text-to-text"
+    },
+    {
+      "model_id": "IteraCompute/MiniCPM5-1B-MXFP4",
+      "last_modified": "2027-01-01T04:49:53.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "text-generation"
     },
     {
-      "model_id": "KaiyangLi/lora-a-1231",
-      "last_modified": "2026-12-31T22:57:04.000Z",
+      "model_id": "IteraCompute/MiniCPM5-1B-NVFP4",
+      "last_modified": "2027-01-01T04:49:50.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "CHachong33/transport-v2f-v2f_smoke_v2f_pos_dfc2e66aeb0",
+      "last_modified": "2027-01-01T04:49:49.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "unknown"
     },
     {
-      "model_id": "richrast/AML-empire4-verl_agent_webshop_qwen3_17b-macro_grpo_1_7b_reasoning_r4-50516c8e6bbd",
-      "last_modified": "2026-12-31T22:56:59.000Z",
+      "model_id": "IteraCompute/Uni-Merge-Qwen3.5-2B-DomainMix-16in1-MXFP4",
+      "last_modified": "2027-01-01T04:49:48.000Z",
       "likes": 0,
       "downloads": 0,
-      "pipeline_tag": "unknown"
+      "pipeline_tag": "image-text-to-text"
     },
     {
-      "model_id": "mradermacher/Smaug-gemma-4-31B-it-faithful-i1-GGUF",
-      "last_modified": "2026-12-31T22:56:30.000Z",
+      "model_id": "smoothovalrock/Gemma-4-26B-A4B-Plato-v1-Heretic-Uncensored-GGUF",
+      "last_modified": "2027-01-01T04:49:45.000Z",
+      "likes": 12,
+      "downloads": 7852,
+      "pipeline_tag": "image-text-to-text"
+    },
+    {
+      "model_id": "IteraCompute/Uni-Merge-Qwen3.5-2B-DomainMix-16in1-NVFP4",
+      "last_modified": "2027-01-01T04:49:45.000Z",
       "likes": 0,
       "downloads": 0,
-      "pipeline_tag": "summarization"
+      "pipeline_tag": "image-text-to-text"
     }
   ]
 }
