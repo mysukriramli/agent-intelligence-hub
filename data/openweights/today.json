@@ -1,185 +1,185 @@
 {
   "metadata": {
     "domain": "openweights",
-    "generated_at": "2027-01-01T04:50:33.278429+00:00",
+    "generated_at": "2027-01-01T14:16:49.927911+00:00",
     "total_items": 25,
     "schema_version": "1.0.0"
   },
   "models": [
     {
-      "model_id": "Prometheus-xy/linen-tide-c321",
-      "last_modified": "2027-01-01T04:50:29.000Z",
+      "model_id": "reaperdoesntknow/reaperdoesntknow",
+      "last_modified": "2027-01-01T14:16:49.000Z",
+      "likes": 2,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "mesh-network/mesh-rodadas",
+      "last_modified": "2027-01-01T14:16:49.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "unknown"
     },
     {
-      "model_id": "Prometheus-xy/sage-grove-1748",
-      "last_modified": "2027-01-01T04:50:27.000Z",
+      "model_id": "reaperdoesntknow/qwenredux",
+      "last_modified": "2027-01-01T14:16:48.000Z",
+      "likes": 0,
+      "downloads": 395,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "reaperdoesntknow/qwen3.5-4B-Code-GGUF",
+      "last_modified": "2027-01-01T14:16:46.000Z",
+      "likes": 0,
+      "downloads": 6569,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "reaperdoesntknow/gemma-270m-math-reasoner",
+      "last_modified": "2027-01-01T14:16:44.000Z",
+      "likes": 0,
+      "downloads": 2303,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "reaperdoesntknow/echo",
+      "last_modified": "2027-01-01T14:16:43.000Z",
+      "likes": 0,
+      "downloads": 1880,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "Alissonerdx/MAGI-2-ComfyUI",
+      "last_modified": "2027-01-01T14:16:43.000Z",
+      "likes": 251,
+      "downloads": 0,
+      "pipeline_tag": "text-to-video"
+    },
+    {
+      "model_id": "SigongJoa/jev-enc-ko-v3",
+      "last_modified": "2027-01-01T14:16:43.000Z",
       "likes": 0,
       "downloads": 0,
       "pipeline_tag": "unknown"
     },
     {
-      "model_id": "ktquant/gemma4-31b-ktq",
-      "last_modified": "2027-01-01T04:50:23.000Z",
+      "model_id": "reaperdoesntknow/delta",
+      "last_modified": "2027-01-01T14:16:42.000Z",
+      "likes": 0,
+      "downloads": 1844,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "reaperdoesntknow/TopologicalQwen",
+      "last_modified": "2027-01-01T14:16:40.000Z",
+      "likes": 0,
+      "downloads": 2335,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "reaperdoesntknow/TameLM",
+      "last_modified": "2027-01-01T14:16:39.000Z",
+      "likes": 0,
+      "downloads": 1800,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "reaperdoesntknow/TameForCasualLM",
+      "last_modified": "2027-01-01T14:16:38.000Z",
       "likes": 1,
-      "downloads": 1339,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "model_id": "ktquant/gemma4-12b-ktq",
-      "last_modified": "2027-01-01T04:50:23.000Z",
-      "likes": 1,
-      "downloads": 485,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "model_id": "CHachong33/transport-v2f-v2f_smoke_v2f_pos_dfc2e66aeb1",
-      "last_modified": "2027-01-01T04:50:16.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "williamblakedev/misread-number-detector",
-      "last_modified": "2027-01-01T04:50:13.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "IteraCompute/Sage-NCP-Preview-9B-Agent-MXFP4",
-      "last_modified": "2027-01-01T04:50:13.000Z",
-      "likes": 0,
-      "downloads": 0,
+      "downloads": 1783,
       "pipeline_tag": "text-generation"
     },
     {
-      "model_id": "CrowdGPT/Crowd-v1.7",
-      "last_modified": "2027-01-01T04:50:10.000Z",
-      "likes": 15,
-      "downloads": 25869,
-      "pipeline_tag": "text-generation"
-    },
-    {
-      "model_id": "IteraCompute/Sage-NCP-Preview-9B-Agent-NVFP4",
-      "last_modified": "2027-01-01T04:50:10.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "text-generation"
-    },
-    {
-      "model_id": "Gearwa/localai-downloads",
-      "last_modified": "2027-01-01T04:50:09.000Z",
-      "likes": 1,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "mur3ai/DeepSeek-V4.1-Flash-1214-E8-CUDA",
-      "last_modified": "2027-01-01T04:50:09.000Z",
-      "likes": 1,
-      "downloads": 0,
-      "pipeline_tag": "text-generation"
-    },
-    {
-      "model_id": "Yurup/kaeru-models-v2",
-      "last_modified": "2027-01-01T04:50:08.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "IteraCompute/Molmo3-4B-MXFP4",
-      "last_modified": "2027-01-01T04:50:08.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "model_id": "IteraCompute/Molmo3-4B-NVFP4",
-      "last_modified": "2027-01-01T04:50:05.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "model_id": "neoneo2345/gemma4-e2b-robot-omni-v6-mlx4bit",
-      "last_modified": "2027-01-01T04:50:04.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "IteraCompute/DeepSeek-OCR-2-MXFP4",
-      "last_modified": "2027-01-01T04:50:02.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "model_id": "IteraCompute/DeepSeek-OCR-2-NVFP4",
-      "last_modified": "2027-01-01T04:50:00.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "model_id": "IteraCompute/MiniCPM-OCR-1.0-MXFP4",
-      "last_modified": "2027-01-01T04:49:57.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "model_id": "IteraCompute/MiniCPM-OCR-1.0-NVFP4",
-      "last_modified": "2027-01-01T04:49:55.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "model_id": "IteraCompute/MiniCPM5-1B-MXFP4",
-      "last_modified": "2027-01-01T04:49:53.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "text-generation"
-    },
-    {
-      "model_id": "IteraCompute/MiniCPM5-1B-NVFP4",
-      "last_modified": "2027-01-01T04:49:50.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "text-generation"
-    },
-    {
-      "model_id": "CHachong33/transport-v2f-v2f_smoke_v2f_pos_dfc2e66aeb0",
-      "last_modified": "2027-01-01T04:49:49.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "unknown"
-    },
-    {
-      "model_id": "IteraCompute/Uni-Merge-Qwen3.5-2B-DomainMix-16in1-MXFP4",
-      "last_modified": "2027-01-01T04:49:48.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "model_id": "smoothovalrock/Gemma-4-26B-A4B-Plato-v1-Heretic-Uncensored-GGUF",
-      "last_modified": "2027-01-01T04:49:45.000Z",
+      "model_id": "reaperdoesntknow/Symiotic-14B",
+      "last_modified": "2027-01-01T14:16:36.000Z",
       "likes": 12,
-      "downloads": 7852,
+      "downloads": 2291,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "Xylolabs/Qwen3-4B-EXL3-4.0bpw",
+      "last_modified": "2027-01-01T14:16:36.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "reaperdoesntknow/Symbiotic-Beta",
+      "last_modified": "2027-01-01T14:16:35.000Z",
+      "likes": 1,
+      "downloads": 2064,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "saikarthikabburi/telugu-panchangam-125m",
+      "last_modified": "2027-01-01T14:16:34.000Z",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "reaperdoesntknow/Symbiotic-8B",
+      "last_modified": "2027-01-01T14:16:33.000Z",
+      "likes": 8,
+      "downloads": 2243,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "reaperdoesntknow/Symbiotic-1B",
+      "last_modified": "2027-01-01T14:16:32.000Z",
+      "likes": 5,
+      "downloads": 2268,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "reaperdoesntknow/Structure-Over-Scale",
+      "last_modified": "2027-01-01T14:16:31.000Z",
+      "likes": 3,
+      "downloads": 0,
+      "pipeline_tag": "unknown"
+    },
+    {
+      "model_id": "reaperdoesntknow/Shepherd-Alpha",
+      "last_modified": "2027-01-01T14:16:30.000Z",
+      "likes": 6,
+      "downloads": 2279,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "reaperdoesntknow/SharperSwarm",
+      "last_modified": "2027-01-01T14:16:28.000Z",
+      "likes": 1,
+      "downloads": 1675,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "reaperdoesntknow/SMOLM2Prover-GGUF",
+      "last_modified": "2027-01-01T14:16:27.000Z",
+      "likes": 0,
+      "downloads": 5866,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "reaperdoesntknow/SMOLM2Prover",
+      "last_modified": "2027-01-01T14:16:26.000Z",
+      "likes": 1,
+      "downloads": 2204,
+      "pipeline_tag": "text-generation"
+    },
+    {
+      "model_id": "Jugan1996/Qwen3.8-27B-WarpBit-2.5b-GGUF",
+      "last_modified": "2027-01-01T14:16:26.000Z",
+      "likes": 1,
+      "downloads": 0,
       "pipeline_tag": "image-text-to-text"
     },
     {
-      "model_id": "IteraCompute/Uni-Merge-Qwen3.5-2B-DomainMix-16in1-NVFP4",
-      "last_modified": "2027-01-01T04:49:45.000Z",
-      "likes": 0,
-      "downloads": 0,
-      "pipeline_tag": "image-text-to-text"
+      "model_id": "reaperdoesntknow/SAGI",
+      "last_modified": "2027-01-01T14:16:25.000Z",
+      "likes": 1,
+      "downloads": 1748,
+      "pipeline_tag": "text-generation"
     }
   ]
 }
